@@ -798,7 +798,7 @@ const FILTERS = [
   }
 
   function featuredHTML(reel){
-    const products = (reel.products || []).map((p, i) => productRowHTML(p, i, { solid: true })).join("");
+    const products = (reel.products || []).map((p, i) => productRowHTML(p, i, { solid: false })).join("");
     return `<article class="featured reveal" data-cat="${esc(reel.cat || "all")}">
       <div class="feat-cover">
         ${thumbHTML(reel)}
