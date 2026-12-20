@@ -1,6 +1,6 @@
 # keito-links · @kateoh.keito
 
-릴스 에디트 — a mobile-first Korean link-in-bio page for **@kateoh.keito**.
+A mobile-first Korean link-in-bio page for **@kateoh.keito**.
 Every reel and product on the page is rendered from one list at the top of `index.html`.
 
 - **Live:** https://themomentumkate-blip.github.io/keito-links/
@@ -14,22 +14,19 @@ Each reel looks like this:
 
 ```js
 {
-  no: "01",                 // card number shown on the cover ("01", "02", …)
-  isNew: true,              // shows the NEW pill (optional)
-  date: "2026.12",          // month label
+  no: "01",                 // optional id (not shown on the page)
+  isNew: true,              // shows the floating NEW pill on the featured cover (optional)
   cat: "skincare",          // "skincare" | "devices" | "amazon"  (filter pills)
-  title: "…",               // reel / video title
-  desc: "…",                // one-line description
+  title: "…",               // short title
+  desc: "…",                // optional one-line sub — only shown on the featured (first) card
   reelUrl: "https://…",     // link on "릴스 보기 ↗" / "릴스 ↗"
   thumb: "",                // optional cover image, e.g. "assets/reel-01.jpg"
   art: "art-01",            // fallback CSS cover when thumb is empty (art-01 / art-02 / art-03)
   products: [
     {
       name: "Product name",
-      desc: "Short note",
       url: "https://…",     // link on "보러가기 ↗"
-      badge: "재구매 100+",  // optional pill ("재구매 100+", "필수템", …)
-      badgeTone: "ink"      // "ink" = espresso pill, "pink" = dusty rose pill
+      badge: "최애템"        // optional small pill on the product bar (leave "" for none)
     }
   ]
 }
@@ -37,11 +34,11 @@ Each reel looks like this:
 
 ### Common edits
 
-- **Add a new reel:** copy one `{ … }` block, paste it at the end of `REELS` (keep the trailing comma rules), and change `no`, `date`, `title`, `desc`, `reelUrl`, `cat`, `products`.
-- **Make a reel the featured hero:** the **first** item in `REELS` is the big featured card; everything after it renders in the editorial index list. To feature another reel, move its block to the top.
-- **Use a real reel cover photo:** drop the image into `assets/` (e.g. `assets/reel-01.jpg`) and set `thumb: "assets/reel-01.jpg"`. Leave `thumb: ""` to keep the built-in soft CSS cover.
-- **Change the profile photo:** in the `<div class="avatar">` block, add `<img src="assets/avatar.jpg" alt="Kate">` right after `<span>K</span>`.
-- **Add a filter category:** add an entry to `FILTERS` and use the same key in the reel's `cat`.
+- **Add a new reel:** copy one `{ … }` block, paste it at the end of `REELS`, and change `cat`, `title`, `reelUrl`, `art`, `products`. Only the first item shows `desc` and the big featured card layout.
+- **Make a reel the featured hero:** the **first** item in `REELS` is the big featured card; everything after it renders as compact horizontal media cards. To feature another reel, move its block to the top.
+- **Use a real reel cover photo:** drop the image into `assets/` (e.g. `assets/reel-01.jpg`) and set `thumb: "assets/reel-01.jpg"`. Leave `thumb: ""` to keep the built-in soft pink CSS cover.
+- **Change the profile photo:** in the `<div class="avatar">` block, add `<img src="assets/avatar.jpg" alt="Kate">` right after `<span>K.</span>`.
+- **Change the filter labels:** edit `FILTERS` near the top of `index.html` (keep the same `key` as the reel's `cat`).
 
 ### Publishing
 
@@ -53,6 +50,7 @@ git add -A && git commit -m "Update reels" && git push
 
 ## Design notes
 
-- Palette (grown-up “어른언니” editorial): warm oat-linen `#F8F4F0 → #F4EFEA`, ivory cards `#FFFFFF / #FCFBF9`, deep espresso ink & CTAs `#2B1E18 / #3B2A22`, restrained dusty rose `#EAD9D9 / #DFC9C9` accent, muted taupe `#76635B`.
-- Type: Playfair Display (italic serif accents) + Pretendard (KR/EN body).
+- Palette (minimal, fresh muted pink + espresso accent): airy blush background `#FDF9FA → #F9F1F3`, crisp white cards `#FFFFFF`, soft tint bars `#FAF3F4`, deep espresso ink `#3A241E` used only for typography / active filter chip / the featured “릴스 보기” CTA, rose pills `#EEDCE0 / #F6E8EB`.
+- Type: Plus Jakarta Sans (Latin & numbers) + Pretendard Variable (Korean) — no serif anywhere.
+- Layout: centered header with `K.` monogram, two light quick-link pills, crisp filter pills, one featured lookbook card (16:9 CSS cover + title + one-line sub + `릴스 보기 ↗` + product bar), followed by compact horizontal media cards (thumbnail left, title + `릴스 ↗`, integrated product bar with `보러가기 ↗`).
 - Pure static HTML/CSS/JS — no build step, no dependencies other than Google Fonts + Pretendard CDN.

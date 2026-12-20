@@ -3,32 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>@kateoh.keito · 릴스 에디트</title>
-<meta name="description" content="캘리포니아 · 데일리 뷰티 & 라이프 — 릴스에 소개한 제품을 직접 써보고 고른 셀렉션. @kateoh.keito">
-<meta name="theme-color" content="#F8F4F0">
-<meta property="og:title" content="@kateoh.keito · 릴스 에디트">
-<meta property="og:description" content="캘리포니아 · 데일리 뷰티 & 라이프 — 직접 써보고 고른 데일리 픽">
+<title>@kateoh.keito</title>
+<meta name="description" content="캘리포니아 · 데일리 뷰티 &amp; 라이프 — @kateoh.keito">
+<meta name="theme-color" content="#FDF9FA">
+<meta property="og:title" content="@kateoh.keito">
+<meta property="og:description" content="캘리포니아 · 데일리 뷰티 &amp; 라이프">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232B1E18'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='36' text-anchor='middle' fill='%23FAF6F0'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23F9F1F3'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-weight='800' font-size='34' letter-spacing='-1' text-anchor='middle' fill='%233A241E'%3EK.%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 
 <script>
 /* ============================================================
    EDIT HERE — every reel + product lives in this one list.
-   reels: [{ no, isNew, date, cat, title, desc, reelUrl,
-             thumb (optional image path), art, products:[{name, desc, badge, badgeTone, url}] }]
+   reels: [{ no, isNew, cat, title, desc, reelUrl,
+             thumb (optional image path), art, products:[{name, badge, url}] }]
    cat: "skincare" | "devices" | "amazon"   (drives the filter pills)
+   The first item in REELS is the big featured card.
    ============================================================ */
 const REELS = [
   {
     no: "01",
     isNew: true,
-    date: "2026.12",
     cat: "skincare",
-    title: "구슬이 브론징 펄 데일리 메이크업",
+    title: "구슬이 브론징 펄 메이크업",
     desc: "은은한 광채가 도는 데일리 치크 & 브론저",
     reelUrl: "https://www.instagram.com/kateoh.keito/",
     thumb: "",            // e.g. "assets/reel-01.jpg" — 비워두면 아래 아트 커버가 나와요
@@ -36,48 +36,38 @@ const REELS = [
     products: [
       {
         name: "Nu Skin Bronzing Pearls (구슬이)",
-        desc: "15년째 쓰는 최애템 · 자연스러운 윤광",
         url: "https://itskeito.com",
-        badge: "재구매 100+",
-        badgeTone: "ink"
+        badge: "최애템"
       }
     ]
   },
   {
     no: "02",
-    date: "2026.12",
     cat: "devices",
     title: "껌딱지 두피 풀고 얼굴 리프팅 1분 컷",
-    desc: "두피 순환부터 풀어주는 아침 1분 루틴",
     reelUrl: "https://www.instagram.com/kateoh.keito/",
     thumb: "",
     art: "art-02",
     products: [
       {
         name: "ageLOC WellSpa iO",
-        desc: "붓기 · 순환 · 라인 케어",
         url: "https://itskeito.com",
-        badge: "필수템",
-        badgeTone: "pink"
+        badge: ""
       }
     ]
   },
   {
     no: "03",
-    date: "2026.12",
     cat: "amazon",
     title: "내돈내산 데일리 뷰티 · 홈 추천템",
-    desc: "아마존에서 직접 쓰고 고른 리스트",
     reelUrl: "https://www.instagram.com/kateoh.keito/",
     thumb: "",
     art: "art-03",
     products: [
       {
         name: "KEITO Amazon Storefront",
-        desc: "뷰티 · 홈 · 키친 큐레이션",
         url: "https://www.amazon.com/shop/w.kateoh",
-        badge: "",
-        badgeTone: ""
+        badge: ""
       }
     ]
   }
@@ -85,34 +75,31 @@ const REELS = [
 
 const FILTERS = [
   { key: "all",      label: "전체" },
-  { key: "skincare", label: "스킨케어 · 메이크업" },
-  { key: "devices",  label: "뷰티 디바이스" },
+  { key: "skincare", label: "스킨케어" },
+  { key: "devices",  label: "디바이스" },
   { key: "amazon",   label: "아마존" }
 ];
 </script>
 
 <style>
   :root{
-    --bg-top:#F8F4F0;
-    --bg-mid:#F6F1EC;
-    --bg-end:#F4EFEA;
+    --bg-top:#FDF9FA;
+    --bg-mid:#FAF2F4;
+    --bg-base:#F9F1F3;
     --card:#FFFFFF;
-    --card-warm:#FCFBF9;
-    --ink:#2B1E18;
-    --ink-soft:#3B2A22;
-    --muted:#76635B;
-    --faint:#A18E85;
-    --line:rgba(47,33,27,0.11);
-    --line-soft:rgba(47,33,27,0.07);
-    --pink:#EAD9D9;
-    --pink-soft:#F2E9E7;
-    --pink-deep:#DFC9C9;
-    --cream:#FAF6F0;
-    --ivory:#FCFBF9;
-    --shadow:0 24px 48px -20px rgba(43,30,24,0.20), 0 4px 14px rgba(43,30,24,0.04);
-    --shadow-soft:0 10px 26px -16px rgba(43,30,24,0.16);
-    --serif:"Playfair Display", "Times New Roman", serif;
-    --sans:"Pretendard Variable", Pretendard, "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif;
+    --tint:#FAF3F4;
+    --ink:#3A241E;
+    --ink-soft:#4A322B;
+    --muted:#8C7476;
+    --faint:#B5A1A3;
+    --line:rgba(58,36,30,0.08);
+    --line-strong:rgba(58,36,30,0.13);
+    --rose:#EEDCE0;
+    --rose-soft:#F6E8EB;
+    --rose-deep:#E4C9CF;
+    --shadow:0 22px 46px -28px rgba(58,36,30,0.26), 0 2px 8px rgba(58,36,30,0.03);
+    --shadow-sm:0 14px 28px -20px rgba(58,36,30,0.20), 0 1px 4px rgba(58,36,30,0.02);
+    --sans:"Plus Jakarta Sans", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif;
   }
 
   *,*::before,*::after{ box-sizing:border-box; }
@@ -122,9 +109,9 @@ const FILTERS = [
     font-family:var(--sans);
     color:var(--ink);
     background:
-      radial-gradient(120% 55% at 50% -8%, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0) 60%),
-      radial-gradient(70% 40% at 100% 30%, rgba(234,217,217,0.40) 0%, rgba(234,217,217,0) 72%),
-      linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 38%, var(--bg-end) 100%);
+      radial-gradient(95% 42% at 50% 0%, #FFFFFF 0%, rgba(255,255,255,0) 64%),
+      radial-gradient(62% 34% at 102% 12%, rgba(238,220,224,0.62) 0%, rgba(238,220,224,0) 74%),
+      linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 40%, var(--bg-base) 100%);
     min-height:100vh;
     -webkit-font-smoothing:antialiased;
     line-height:1.5;
@@ -134,128 +121,98 @@ const FILTERS = [
   a{ color:inherit; text-decoration:none; }
   button{ font:inherit; color:inherit; border:0; background:none; cursor:pointer; }
   img{ display:block; max-width:100%; }
-  ::selection{ background:var(--pink); color:var(--ink); }
+  ::selection{ background:var(--rose); color:var(--ink); }
 
   .wrap{
     width:100%;
     max-width:480px;
     margin:0 auto;
-    padding:calc(30px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));
+    padding:calc(32px + env(safe-area-inset-top)) 20px calc(44px + env(safe-area-inset-bottom));
   }
 
   /* ---------- Header ---------- */
-  .hero{ text-align:center; padding-top:8px; }
+  .hero{ text-align:center; padding-top:4px; }
 
   .avatar{
     position:relative;
-    width:92px; height:92px;
-    margin:0 auto 16px;
+    width:82px; height:82px;
+    margin:0 auto 15px;
     border-radius:50%;
     background:
-      radial-gradient(circle at 30% 26%, #FFFFFF 0%, rgba(255,255,255,0) 48%),
-      linear-gradient(150deg, #F4ECE6 0%, #E5D4D0 55%, #B68F8A 100%);
+      radial-gradient(circle at 32% 24%, #FFFFFF 0%, rgba(255,255,255,0) 52%),
+      linear-gradient(150deg, #FFFFFF 0%, #F7E9EC 52%, #EACFD6 100%);
     border:3px solid #FFFFFF;
-    box-shadow:0 16px 30px -14px rgba(43,30,24,0.28);
+    box-shadow:0 16px 30px -16px rgba(58,36,30,0.30), 0 0 0 1px rgba(58,36,30,0.05);
     display:flex; align-items:center; justify-content:center;
     overflow:hidden;
   }
   .avatar span{
-    font-family:var(--serif);
-    font-style:italic;
-    font-weight:500;
-    font-size:44px;
+    font-family:var(--sans);
+    font-weight:800;
+    font-size:29px;
+    letter-spacing:-0.07em;
     color:var(--ink);
-    transform:translateY(-2px);
-    letter-spacing:-0.02em;
+    padding-left:2px;
+    transform:translateY(-1px);
   }
   .avatar img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 
   .handle{
     margin:0;
-    font-size:26px;
-    font-weight:760;
-    letter-spacing:-0.025em;
+    font-size:25px;
+    font-weight:800;
+    letter-spacing:-0.045em;
     color:var(--ink);
     line-height:1.15;
   }
   .tagline{
-    margin:9px 0 0;
-    font-family:var(--sans);
-    font-weight:440;
-    font-size:17px;
-    letter-spacing:0.05em;
-    color:var(--ink-soft);
-    line-height:1.4;
-  }
-  .cats{
     margin:8px 0 0;
-    font-size:12px;
-    font-weight:540;
-    letter-spacing:0.1em;
+    font-weight:500;
+    font-size:14px;
+    letter-spacing:-0.012em;
     color:var(--muted);
-  }
-  .pick-pill{
-    display:inline-flex;
-    align-items:center;
-    gap:7px;
-    margin:16px 0 0;
-    padding:8px 15px 8px 12px;
-    border-radius:999px;
-    background:rgba(255,255,255,0.80);
-    border:1px solid var(--line);
-    box-shadow:0 8px 20px -14px rgba(43,30,24,0.24);
-    font-size:11px;
-    font-weight:600;
-    letter-spacing:0.07em;
-    color:var(--ink-soft);
-    white-space:nowrap;
-    backdrop-filter:blur(6px);
-    -webkit-backdrop-filter:blur(6px);
-  }
-  .pick-pill .dot{
-    width:6px; height:6px; border-radius:50%;
-    background:var(--ink-soft);
-    flex:none;
+    line-height:1.45;
   }
 
-  /* Quick links */
+  /* Quick links — light, airy pills */
   .quick{
     display:grid;
     grid-template-columns:1fr 1fr;
-    gap:10px;
-    margin-top:20px;
+    gap:9px;
+    margin-top:22px;
   }
   .quick a{
-    display:flex; align-items:center; justify-content:center; gap:6px;
+    display:flex; align-items:center; justify-content:center; gap:3px;
     min-height:46px;
-    padding:12px 8px;
-    border-radius:14px;
-    font-size:12.5px;
-    font-weight:680;
-    letter-spacing:0.01em;
+    padding:12px 10px;
+    border-radius:999px;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:-0.015em;
     white-space:nowrap;
-    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    transition:transform .18s ease, background .18s ease, border-color .18s ease;
     -webkit-tap-highlight-color:transparent;
   }
   .quick a:active{ transform:scale(0.98); }
   .quick .primary{
-    background:var(--ink);
-    color:var(--cream);
-    box-shadow:0 12px 22px -14px rgba(43,30,24,0.55);
-  }
-  .quick .secondary{
-    background:var(--card-warm);
+    background:#FFFFFF;
     border:1px solid var(--line);
     color:var(--ink);
+    box-shadow:var(--shadow-sm);
   }
-  .quick .arr{ font-size:12px; opacity:.75; }
+  .quick .secondary{
+    background:rgba(238,220,224,0.55);
+    border:1px solid rgba(58,36,30,0.06);
+    color:var(--ink);
+  }
+  .quick .arr{ font-size:12px; opacity:.62; margin-left:3px; }
 
   /* Filter pills */
   .filters{
     display:flex;
-    gap:6px;
-    margin:22px -20px 0;
-    padding:2px 20px 4px;
+    gap:7px;
+    margin:22px 0 0;
+    padding:2px 0 2px;
     overflow-x:auto;
     scrollbar-width:none;
     -webkit-overflow-scrolling:touch;
@@ -263,14 +220,14 @@ const FILTERS = [
   .filters::-webkit-scrollbar{ display:none; }
   .fchip{
     flex:none;
-    padding:8px 10px;
+    padding:8px 14px;
     border-radius:999px;
-    font-size:12px;
-    font-weight:620;
-    letter-spacing:0.01em;
+    font-size:12.5px;
+    font-weight:650;
+    letter-spacing:-0.015em;
     color:var(--muted);
-    background:rgba(252,251,249,0.72);
-    border:1px solid var(--line-soft);
+    background:rgba(255,255,255,0.74);
+    border:1px solid var(--line);
     transition:background .2s ease, color .2s ease, border-color .2s ease;
     -webkit-tap-highlight-color:transparent;
     white-space:nowrap;
@@ -278,450 +235,319 @@ const FILTERS = [
   .fchip[aria-pressed="true"]{
     background:var(--ink);
     border-color:var(--ink);
-    color:var(--cream);
-  }
-
-  /* ---------- Section label ---------- */
-  .sec-head{
-    display:flex; align-items:center; gap:12px;
-    margin:30px 0 14px;
-    padding:0 2px;
-  }
-  .sec-head h2{
-    margin:0;
-    font-family:var(--sans);
-    font-weight:620;
-    font-size:14.5px;
-    letter-spacing:0.15em;
-    color:var(--ink);
-    white-space:nowrap;
-  }
-  .sec-head .rule{ flex:1; height:1px; background:var(--line); }
-  .sec-head .count{
-    font-size:11px;
-    font-weight:560;
-    letter-spacing:0.07em;
-    color:var(--faint);
-    white-space:nowrap;
+    color:#FFF9F8;
   }
 
   /* ---------- Featured card (reel 01) ---------- */
   .featured{
+    margin-top:16px;
     background:var(--card);
     border:1px solid var(--line);
-    border-radius:22px;
+    border-radius:28px;
     box-shadow:var(--shadow);
+    padding:10px;
     overflow:hidden;
   }
   .feat-cover{
     position:relative;
-    aspect-ratio:16 / 10;
-    margin:10px;
-    border-radius:16px;
+    aspect-ratio:16 / 9;
+    border-radius:20px;
     overflow:hidden;
     isolation:isolate;
   }
   .feat-cover .thumb-art{ position:absolute; inset:0; }
   .feat-cover img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
 
-  .cover-tags{
-    position:absolute; left:12px; top:12px;
-    display:flex; align-items:center; gap:8px;
-    z-index:2;
-  }
   .pill-new{
+    position:absolute; left:12px; top:12px; z-index:2;
     display:inline-flex; align-items:center;
-    padding:5px 11px 4px;
+    padding:6px 11px 5px;
     border-radius:999px;
-    background:var(--ink-soft);
-    color:var(--cream);
-    font-size:10.5px;
-    font-weight:760;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-  }
-  .cover-date{
-    padding:5px 10px 4px;
-    border-radius:999px;
-    background:rgba(252,251,249,0.86);
-    color:var(--ink-soft);
-    font-size:11px;
-    font-weight:640;
-    letter-spacing:0.04em;
-    backdrop-filter:blur(6px);
-    -webkit-backdrop-filter:blur(6px);
-  }
-  .cover-no{
-    position:absolute; right:12px; bottom:12px;
-    width:36px; height:36px;
-    display:flex; align-items:center; justify-content:center;
-    border-radius:50%;
-    background:rgba(252,251,249,0.92);
+    background:rgba(255,255,255,0.86);
     color:var(--ink);
-    font-family:var(--serif);
-    font-style:italic;
-    font-size:14px;
-    font-weight:600;
-    z-index:2;
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:0.13em;
+    text-transform:uppercase;
+    box-shadow:0 6px 14px -8px rgba(58,36,30,0.3);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
   }
 
-  .feat-body{ padding:10px 20px 20px; }
+  .feat-body{ padding:17px 10px 8px; }
   .feat-body h3{
     margin:0;
-    font-size:23px;
+    font-size:22px;
     font-weight:800;
-    letter-spacing:-0.035em;
-    line-height:1.24;
+    letter-spacing:-0.045em;
+    line-height:1.25;
     color:var(--ink);
     text-wrap:balance;
   }
-  .feat-body .desc{
-    margin:7px 0 0;
-    font-size:14px;
+  .feat-sub{
+    margin:6px 0 0;
+    font-size:13.5px;
+    font-weight:500;
+    letter-spacing:-0.012em;
     color:var(--muted);
-    line-height:1.55;
-    letter-spacing:-0.005em;
+    line-height:1.5;
     text-wrap:pretty;
   }
   .btn-watch{
     display:inline-flex;
     align-items:center;
-    gap:10px;
-    margin-top:16px;
-    padding:9px 18px 9px 9px;
+    gap:9px;
+    margin-top:14px;
+    padding:9px 16px 9px 9px;
     border-radius:999px;
     background:var(--ink);
-    color:var(--cream);
-    font-size:13.5px;
+    color:#FFF9F8;
+    font-size:13px;
     font-weight:700;
-    letter-spacing:0.01em;
-    box-shadow:0 14px 26px -16px rgba(43,30,24,0.65);
-    transition:transform .18s ease, box-shadow .18s ease;
+    letter-spacing:-0.01em;
+    box-shadow:0 14px 24px -16px rgba(58,36,30,0.6);
+    transition:transform .18s ease, background .18s ease;
     -webkit-tap-highlight-color:transparent;
   }
   .btn-watch:active{ transform:scale(0.98); }
   .btn-watch .play{
-    width:30px; height:30px;
+    width:26px; height:26px;
     border-radius:50%;
-    background:var(--pink);
+    background:var(--rose);
     display:flex; align-items:center; justify-content:center;
     flex:none;
   }
-  .btn-watch .play svg{ width:11px; height:11px; margin-left:1px; }
-  .btn-watch .arr{ opacity:.7; font-size:12px; }
+  .btn-watch .play svg{ width:9px; height:9px; margin-left:1px; }
+  .btn-watch .arr{ opacity:.65; font-size:11px; }
 
-  .prod-label{
-    display:flex; align-items:center; gap:10px;
-    margin:20px 0 4px;
-    font-size:11px;
-    font-weight:620;
-    letter-spacing:0.1em;
-    color:var(--faint);
-  }
-  .prod-label::after{
-    content:""; flex:1; height:1px; background:var(--line-soft);
-  }
-
-  .prod-row{
+  /* ---------- Product bar (shared) ---------- */
+  .p-bar{
     display:flex;
-    align-items:flex-start;
-    gap:12px;
-    padding:14px 0;
-    border-top:1px solid var(--line-soft);
+    align-items:center;
+    gap:10px;
+    background:var(--tint);
+    border:1px solid rgba(58,36,30,0.05);
+    border-radius:18px;
+    padding:9px 9px 9px 11px;
   }
-  .prod-row:first-of-type{ border-top:0; }
-  .prod-idx{
+  .p-bar.in-card{ margin-top:16px; }
+  .p-dot{
     flex:none;
-    width:18px;
-    padding-top:2px;
-    font-family:var(--serif);
-    font-style:italic;
-    font-size:13px;
-    color:var(--faint);
+    width:34px; height:34px;
+    border-radius:50%;
+    border:1px solid rgba(58,36,30,0.08);
+    background:radial-gradient(circle at 32% 28%, #FFFFFF 0%, #F9E9E5 46%, #E8C6C8 100%);
+    box-shadow:inset 0 -4px 8px rgba(58,36,30,0.06);
   }
-  .prod-main{ flex:1; min-width:0; }
-  .prod-name{
+  .p-dot.art-02{ background:radial-gradient(circle at 32% 28%, #FFFFFF 0%, #F6E4F0 46%, #D7B6D4 100%); }
+  .p-dot.art-03{ background:radial-gradient(circle at 32% 28%, #FFFFFF 0%, #FDEEF0 46%, #EBCFD3 100%); }
+  .p-info{ flex:1; min-width:0; }
+  .p-name{
     margin:0;
-    font-size:16.5px;
-    font-weight:760;
+    font-size:13px;
+    font-weight:750;
     letter-spacing:-0.025em;
     line-height:1.32;
     color:var(--ink);
   }
-  .prod-desc{
-    margin:3px 0 0;
-    font-size:12.75px;
-    line-height:1.55;
-    color:var(--muted);
-    letter-spacing:-0.003em;
-    text-wrap:pretty;
-  }
-  .prod-side{
-    flex:none;
-    display:flex;
-    flex-direction:column;
-    align-items:flex-end;
-    gap:7px;
-    padding-top:1px;
-  }
-  .badge{
-    display:inline-flex;
-    align-items:baseline;
-    gap:2px;
-    padding:4px 10px 3px;
+  .p-tag{
+    display:inline-block;
+    margin-left:5px;
+    padding:3px 8px 2px;
     border-radius:999px;
-    font-size:12px;
-    font-weight:760;
-    letter-spacing:0.01em;
-    line-height:1.25;
+    background:var(--rose);
+    color:var(--ink);
+    font-size:10.5px;
+    font-weight:750;
+    letter-spacing:0;
+    vertical-align:1px;
     white-space:nowrap;
   }
-  .badge.ink{ background:var(--ink-soft); color:var(--cream); }
-  .badge.pink{ background:var(--pink); color:var(--ink-soft); }
-  .badge .small{ font-size:10px; font-weight:640; opacity:.8; }
   .btn-view{
+    flex:none;
     display:inline-flex;
     align-items:center;
-    gap:5px;
-    padding:7px 13px;
+    gap:4px;
+    padding:8px 12px;
     border-radius:999px;
-    background:var(--pink-soft);
-    border:1px solid rgba(47,33,27,0.10);
-    color:var(--ink-soft);
-    font-size:12px;
-    font-weight:720;
-    letter-spacing:0.015em;
+    background:#FFFFFF;
+    border:1px solid var(--line-strong);
+    color:var(--ink);
+    font-size:11.5px;
+    font-weight:750;
+    letter-spacing:-0.015em;
     white-space:nowrap;
-    transition:background .18s ease, transform .18s ease, color .18s ease;
+    transition:background .18s ease, transform .18s ease, border-color .18s ease;
     -webkit-tap-highlight-color:transparent;
   }
   .btn-view:active{ transform:scale(0.97); }
-  .btn-view .arr{ font-size:10.5px; opacity:.75; }
-  .btn-view.solid{
-    background:var(--ink);
-    border-color:var(--ink);
-    color:var(--cream);
-  }
-  .btn-view.solid .arr{ opacity:.8; }
+  .btn-view .arr{ font-size:10px; opacity:.6; }
 
-  /* ---------- Editorial index (reels 02, 03, ...) ---------- */
-  .index{ margin-top:8px; }
-  .idx-item{
-    padding:22px 2px 24px;
-    border-top:1px solid var(--line);
+  /* ---------- Compact media cards (reels 02, 03, ...) ---------- */
+  .stack{ margin-top:12px; display:grid; gap:12px; }
+  .media-card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:24px;
+    box-shadow:var(--shadow-sm);
+    padding:10px;
   }
-  .idx-item:first-child{ border-top:0; padding-top:12px; }
-
-  .idx-top{
+  .media-top{
     display:flex;
-    gap:14px;
     align-items:flex-start;
+    gap:12px;
+    padding:2px 4px 0 2px;
   }
-  .idx-no{
+  .media-thumb{
     flex:none;
-    width:30px;
-    font-family:var(--serif);
-    font-style:italic;
-    font-weight:500;
-    font-size:24px;
-    line-height:1;
-    color:var(--ink-soft);
-    padding-top:2px;
-    letter-spacing:-0.02em;
-  }
-  .idx-thumb{
-    flex:none;
-    position:relative;
-    width:78px; height:78px;
-    border-radius:16px;
+    width:82px; height:82px;
+    border-radius:18px;
     overflow:hidden;
-    box-shadow:0 12px 22px -14px rgba(43,30,24,0.36);
+    position:relative;
     isolation:isolate;
+    box-shadow:0 10px 18px -12px rgba(58,36,30,0.3);
   }
-  .idx-thumb .thumb-art{ position:absolute; inset:0; }
-  .idx-thumb img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-
-  .idx-info{ flex:1; min-width:0; padding-top:2px; }
-  .idx-meta{
-    display:flex; align-items:center; gap:8px;
-    font-size:10.5px;
-    font-weight:640;
-    letter-spacing:0.13em;
-    text-transform:uppercase;
-    color:var(--faint);
-  }
-  .idx-meta .mini-new{
-    padding:3px 8px 2px;
-    border-radius:999px;
-    background:var(--ink-soft);
-    color:var(--cream);
-    font-size:9px;
-    letter-spacing:0.12em;
-  }
-  .idx-title{
-    margin:5px 0 0;
-    font-size:17.5px;
+  .media-thumb .thumb-art{ position:absolute; inset:0; }
+  .media-thumb img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .media-info{ flex:1; min-width:0; padding-top:3px; }
+  .media-title{
+    margin:0;
+    font-size:16px;
     font-weight:780;
-    letter-spacing:-0.03em;
-    line-height:1.3;
+    letter-spacing:-0.035em;
+    line-height:1.32;
     color:var(--ink);
     text-wrap:balance;
   }
-  .idx-desc{
-    margin:4px 0 0;
-    font-size:12.75px;
-    line-height:1.5;
-    color:var(--muted);
-    text-wrap:pretty;
-  }
-  .btn-watch-sm{
+  .btn-reel{
     display:inline-flex;
     align-items:center;
-    gap:6px;
-    margin-top:10px;
-    padding:6px 12px 6px 11px;
+    gap:4px;
+    margin-top:8px;
+    padding:6px 11px;
     border-radius:999px;
-    border:1px solid rgba(47,33,27,0.24);
-    color:var(--ink);
+    background:var(--rose-soft);
+    border:1px solid rgba(58,36,30,0.05);
+    color:var(--ink-soft);
     font-size:11.5px;
-    font-weight:700;
-    letter-spacing:0.015em;
+    font-weight:720;
+    letter-spacing:-0.01em;
     transition:background .18s ease, transform .18s ease;
     -webkit-tap-highlight-color:transparent;
   }
-  .btn-watch-sm:active{ transform:scale(0.97); }
-  .btn-watch-sm .arr{ font-size:10px; opacity:.7; }
+  .btn-reel:active{ transform:scale(0.97); }
+  .btn-reel .arr{ font-size:10px; opacity:.6; }
 
-  .idx-products{
-    margin:14px 0 0 44px;
-    display:grid;
-    gap:8px;
-  }
-  .p-card{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    padding:13px 13px 13px 15px;
-    background:var(--card-warm);
-    border:1px solid var(--line);
-    border-radius:14px;
-    box-shadow:var(--shadow-soft);
-  }
-  .p-card .prod-main{ flex:1; min-width:0; }
-  .p-card .prod-name{ font-size:14.5px; }
-  .p-card .prod-desc{ font-size:12px; margin-top:2px; }
-  .p-card .prod-side{
-    flex:none;
-    flex-direction:column;
-    align-items:flex-end;
-    gap:6px;
-  }
+  .media-card .p-bar{ margin-top:9px; padding:8px 8px 8px 10px; border-radius:16px; gap:9px; }
+  .media-card .p-dot{ width:30px; height:30px; }
+  .media-card .p-name{ font-size:12.5px; }
+  .media-card .p-tag{ font-size:10px; padding:2px 7px 1px; }
+  .media-card .btn-view{ padding:7px 11px; font-size:11px; }
 
-  /* ---------- Thumb art (CSS-only covers, swap via thumb:"assets/…") ---------- */
+  /* ---------- Cover art (CSS-only, swap via thumb:"assets/…") ---------- */
   .thumb-art{
-    background:#E8DCD5;
+    background:#F6E4E7;
     position:relative;
     overflow:hidden;
   }
   .thumb-art::after{
     content:"";
     position:absolute; inset:0;
-    background:linear-gradient(150deg, rgba(255,255,255,0.34) 0%, rgba(255,255,255,0) 42%);
+    background:linear-gradient(148deg, rgba(255,255,255,0.42) 0%, rgba(255,255,255,0) 44%);
     pointer-events:none;
   }
-  /* 01 — bronzing pearls: warm champagne linen with ivory pearls */
+  /* 01 — bronzing pearls: fresh blush champagne with pearl orbs */
   .art-01{
     background:
-      radial-gradient(circle at 26% 34%, #FFFBF6 0%, #F3E2D6 7%, rgba(243,226,214,0) 8.5%),
-      radial-gradient(circle at 50% 27%, #FFFBF6 0%, #EBD4C4 8%, rgba(235,212,196,0) 9.5%),
-      radial-gradient(circle at 73% 39%, #FFFBF6 0%, #EFDACA 7.5%, rgba(239,218,202,0) 9%),
-      radial-gradient(circle at 39% 58%, #FFFBF6 0%, #E5C8B7 9%, rgba(229,200,183,0) 10.5%),
-      radial-gradient(circle at 66% 63%, #FFFBF6 0%, #DDB9A6 8.5%, rgba(221,185,166,0) 10%),
-      radial-gradient(circle at 86% 70%, #FFFBF6 0%, #EAD0C0 6%, rgba(234,208,192,0) 7.5%),
-      linear-gradient(150deg, #F0E4DA 0%, #DCC4B5 52%, #B39181 100%);
+      radial-gradient(circle at 24% 34%, #FFFFFF 0%, #FCEDE8 7.5%, rgba(252,237,232,0) 9%),
+      radial-gradient(circle at 47% 25%, #FFFFFF 0%, #F7DBD6 8%, rgba(247,219,214,0) 9.5%),
+      radial-gradient(circle at 71% 37%, #FFFFFF 0%, #F2D0CC 7.5%, rgba(242,208,204,0) 9%),
+      radial-gradient(circle at 36% 62%, #FFFFFF 0%, #F0CEC9 9%, rgba(240,206,201,0) 10.5%),
+      radial-gradient(circle at 63% 68%, #FFFFFF 0%, #E7BBBC 8.5%, rgba(231,187,188,0) 10%),
+      radial-gradient(circle at 86% 76%, #FFFFFF 0%, #F2D6D4 6%, rgba(242,214,212,0) 7.5%),
+      linear-gradient(145deg, #FEF1F2 0%, #F4D8DB 48%, #DCADB4 100%);
   }
-  /* 02 — wellspa iO: dusty rose-mauve with circulation ripples */
+  /* 02 — wellspa iO: fresh blush-lilac with soft ripples */
   .art-02{
     background:
-      repeating-radial-gradient(circle at 62% 44%, rgba(255,251,246,0) 0 10px, rgba(255,251,246,0.40) 11px 12px, rgba(255,251,246,0) 13px 22px),
-      radial-gradient(circle at 62% 44%, rgba(255,251,246,0.68) 0%, rgba(255,251,246,0) 34%),
-      linear-gradient(150deg, #EAD9D9 0%, #D6BFBF 52%, #9F7F83 100%);
+      repeating-radial-gradient(circle at 60% 46%, rgba(255,255,255,0) 0 10px, rgba(255,255,255,0.46) 11px 12px, rgba(255,255,255,0) 13px 22px),
+      radial-gradient(circle at 60% 46%, rgba(255,255,255,0.78) 0%, rgba(255,255,255,0) 36%),
+      linear-gradient(145deg, #F9E9F3 0%, #EDD2E4 50%, #C9A8C9 100%);
   }
-  /* 03 — amazon storefront: warm linen with fine editorial stripes */
+  /* 03 — amazon storefront: airy blush with fine diagonal lines */
   .art-03{
     background:
-      repeating-linear-gradient(115deg, rgba(47,33,27,0.055) 0 1px, rgba(47,33,27,0) 1px 13px),
-      radial-gradient(circle at 78% 22%, rgba(255,255,255,0.62) 0%, rgba(255,255,255,0) 36%),
-      linear-gradient(150deg, #F4EDE4 0%, #E5D5C6 55%, #BFA28D 100%);
+      repeating-linear-gradient(115deg, rgba(58,36,30,0.045) 0 1px, rgba(58,36,30,0) 1px 12px),
+      radial-gradient(circle at 80% 20%, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 40%),
+      linear-gradient(145deg, #FEF4F4 0%, #F7E0E3 55%, #E4C5CA 100%);
   }
 
   /* ---------- Footer ---------- */
   .footer{
-    margin-top:34px;
+    margin-top:32px;
     text-align:center;
   }
   .btn-ig{
     display:inline-flex;
     align-items:center;
-    gap:10px;
-    padding:13px 26px;
+    gap:8px;
+    padding:12px 22px;
     border-radius:999px;
-    background:var(--card);
+    background:#FFFFFF;
     border:1px solid var(--line);
-    box-shadow:var(--shadow-soft);
-    font-size:14.5px;
-    font-weight:720;
-    letter-spacing:-0.01em;
+    box-shadow:var(--shadow-sm);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:-0.015em;
     color:var(--ink);
-    transition:transform .18s ease;
+    transition:transform .18s ease, border-color .18s ease;
     -webkit-tap-highlight-color:transparent;
   }
   .btn-ig:active{ transform:scale(0.98); }
-  .btn-ig svg{ width:18px; height:18px; flex:none; }
+  .btn-ig svg{ width:17px; height:17px; flex:none; }
   .foot-note{
-    margin:18px 0 0;
-    font-family:var(--serif);
-    font-style:italic;
-    font-size:14.5px;
+    margin:16px 0 0;
+    font-size:11.5px;
+    font-weight:550;
     letter-spacing:0.01em;
     color:var(--faint);
   }
 
   .empty{
-    padding:40px 16px;
+    margin-top:16px;
+    padding:36px 16px;
     text-align:center;
     font-size:13px;
     color:var(--muted);
-    border:1px dashed var(--line);
-    border-radius:18px;
-    background:rgba(252,251,249,0.7);
+    border:1px dashed var(--line-strong);
+    border-radius:20px;
+    background:rgba(255,255,255,0.6);
   }
   [hidden]{ display:none !important; }
 
   /* ---------- Entrance ---------- */
   @media (prefers-reduced-motion: no-preference){
-    .reveal{ animation:rise .7s cubic-bezier(.2,.7,.2,1) both; }
-    .reveal:nth-child(2){ animation-delay:.06s; }
-    .reveal:nth-child(3){ animation-delay:.12s; }
-    .reveal:nth-child(4){ animation-delay:.18s; }
-    @keyframes rise{ from{ opacity:0; transform:translateY(12px); } to{ opacity:1; transform:none; } }
+    .reveal{ animation:rise .65s cubic-bezier(.2,.7,.2,1) both; }
+    .reveal:nth-child(2){ animation-delay:.05s; }
+    .reveal:nth-child(3){ animation-delay:.1s; }
+    .reveal:nth-child(4){ animation-delay:.15s; }
+    @keyframes rise{ from{ opacity:0; transform:translateY(10px); } to{ opacity:1; transform:none; } }
   }
 
-  /* Subtle desktop hover states — quiet, editorial */
+  /* Subtle desktop hover states */
   @media (hover: hover){
-    .quick .primary:hover{ background:#3B2A22; }
-    .quick .secondary:hover{ border-color:rgba(47,33,27,0.22); }
-    .fchip:hover{ border-color:rgba(47,33,27,0.22); }
-    .btn-watch:hover{ background:#3B2A22; }
-    .btn-view:hover{ background:var(--pink); border-color:var(--pink-deep); }
-    .btn-view.solid:hover{ background:#3B2A22; border-color:#3B2A22; }
-    .btn-watch-sm:hover{ background:var(--ink); color:var(--cream); }
-    .btn-ig:hover{ background:var(--ivory); }
+    .quick a:hover{ border-color:var(--line-strong); }
+    .quick .secondary:hover{ background:rgba(238,220,224,0.8); }
+    .fchip:hover{ border-color:var(--line-strong); color:var(--ink-soft); }
+    .fchip[aria-pressed="true"]:hover{ color:#FFF9F8; }
+    .btn-watch:hover{ background:#4A322B; }
+    .btn-view:hover{ background:var(--rose-soft); border-color:var(--rose-deep); }
+    .btn-reel:hover{ background:var(--rose); }
+    .btn-ig:hover{ border-color:var(--line-strong); }
   }
 
   @media (min-width: 520px){
     .wrap{ padding-left:28px; padding-right:28px; }
-    .filters{ margin-left:-28px; margin-right:-28px; padding-left:28px; padding-right:28px; }
   }
 </style>
 </head>
@@ -731,17 +557,15 @@ const FILTERS = [
   <!-- ===== Profile header ===== -->
   <header class="hero reveal">
     <div class="avatar" aria-hidden="true">
-      <span>K</span>
+      <span>K.</span>
       <!-- 프로필 사진을 넣고 싶으면: <img src="assets/avatar.jpg" alt=""> -->
     </div>
     <h1 class="handle">@kateoh.keito</h1>
     <p class="tagline">캘리포니아 · 데일리 뷰티 &amp; 라이프</p>
-    <p class="cats">뷰티 · 웰니스 · 데일리 페이보릿</p>
-    <div class="pick-pill"><span class="dot"></span>직접 써보고 고른 데일리 픽</div>
 
     <nav class="quick" aria-label="퀵 링크">
       <a class="primary" href="https://itskeito.com" target="_blank" rel="noopener">KEITO SHOP <span class="arr">↗</span></a>
-      <a class="secondary" href="https://www.amazon.com/shop/w.kateoh" target="_blank" rel="noopener">아마존 스토어프론트 <span class="arr">↗</span></a>
+      <a class="secondary" href="https://www.amazon.com/shop/w.kateoh" target="_blank" rel="noopener">아마존 추천템 <span class="arr">↗</span></a>
     </nav>
   </header>
 
@@ -750,23 +574,18 @@ const FILTERS = [
 
   <!-- ===== Reel content (rendered from REELS above) ===== -->
   <section aria-label="릴스와 제품">
-    <div class="sec-head reveal">
-      <h2>릴스 에디트</h2>
-      <span class="rule"></span>
-      <span class="count" id="count"></span>
-    </div>
     <div id="featured"></div>
-    <div id="index" class="index"></div>
+    <div id="stack" class="stack"></div>
     <div id="empty" class="empty" hidden>이 카테고리에는 아직 글이 없어요</div>
   </section>
 
   <!-- ===== Footer ===== -->
   <footer class="footer reveal">
     <a class="btn-ig" href="https://www.instagram.com/kateoh.keito/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#2B1E18" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#3A241E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/>
         <circle cx="12" cy="12" r="4.4"/>
-        <circle cx="17.4" cy="6.6" r="1.1" fill="#2B1E18" stroke="none"/>
+        <circle cx="17.4" cy="6.6" r="1.1" fill="#3A241E" stroke="none"/>
       </svg>
       인스타그램 · @kateoh.keito
     </a>
@@ -780,99 +599,59 @@ const FILTERS = [
   const esc = s => String(s == null ? "" : s)
     .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
-  const countText = n => "총 " + String(n).padStart(2, "0") + "건";
-
-  function thumbHTML(reel, cls){
+  function thumbHTML(reel){
     if (reel.thumb) return `<img src="${esc(reel.thumb)}" alt="${esc(reel.title)}" loading="lazy">`;
     return `<div class="thumb-art ${esc(reel.art || "art-01")}"></div>`;
   }
 
-  function badgeHTML(p){
-    if (!p.badge) return "";
-    const tone = p.badgeTone === "ink" ? "ink" : "pink";
-    const raw = esc(p.badge);
-    const m = raw.match(/^(.+?)(\/\s*10)$/);
-    const inner = m ? `${m[1]}<span class="small">${m[2].replace(/\s/g,"")}</span>` : raw;
-    return `<span class="badge ${tone}">${inner}</span>`;
-  }
-
-  function productRowHTML(p, i, opts){
-    const solid = opts && opts.solid;
-    const idx = `<span class="prod-idx">${i + 1}</span>`;
-    const side = `<div class="prod-side">
-        ${badgeHTML(p)}
-        <a class="btn-view${solid ? " solid" : ""}" href="${esc(p.url)}" target="_blank" rel="noopener">보러가기 <span class="arr">↗</span></a>
+  function productBarHTML(p, artKey){
+    const art = artKey ? ` ${esc(artKey)}` : "";
+    const tag = p.badge ? `<span class="p-tag">${esc(p.badge)}</span>` : "";
+    return `<div class="p-bar">
+        <span class="p-dot${art}" aria-hidden="true"></span>
+        <div class="p-info">
+          <p class="p-name">${esc(p.name)}${tag}</p>
+        </div>
+        <a class="btn-view" href="${esc(p.url)}" target="_blank" rel="noopener">보러가기 <span class="arr">↗</span></a>
       </div>`;
-    return `<div class="prod-row">
-      ${opts && opts.noIdx ? "" : idx}
-      <div class="prod-main">
-        <p class="prod-name">${esc(p.name)}</p>
-        ${p.desc ? `<p class="prod-desc">${esc(p.desc)}</p>` : ""}
-      </div>
-      ${side}
-    </div>`;
   }
 
   function featuredHTML(reel){
-    const products = (reel.products || []).map((p, i) => productRowHTML(p, i, { solid: false })).join("");
+    const products = (reel.products || []).map(p => productBarHTML(p, reel.art)).join("");
     return `<article class="featured reveal" data-cat="${esc(reel.cat || "all")}">
       <div class="feat-cover">
         ${thumbHTML(reel)}
-        <div class="cover-tags">
-          ${reel.isNew ? `<span class="pill-new">NEW</span>` : ""}
-          <span class="cover-date">${esc(reel.date)}</span>
-        </div>
-        <span class="cover-no">${esc(reel.no)}</span>
+        ${reel.isNew ? `<span class="pill-new">NEW</span>` : ""}
       </div>
       <div class="feat-body">
         <h3>${esc(reel.title)}</h3>
-        <p class="desc">${esc(reel.desc)}</p>
+        ${reel.desc ? `<p class="feat-sub">${esc(reel.desc)}</p>` : ""}
         <a class="btn-watch" href="${esc(reel.reelUrl)}" target="_blank" rel="noopener">
-          <span class="play"><svg viewBox="0 0 10 12" fill="#2B1E18" aria-hidden="true"><path d="M0 0.6v10.8a.6.6 0 0 0 .93.5l8.5-5.4a.6.6 0 0 0 0-1L.93.1A.6.6 0 0 0 0 .6z"/></svg></span>
+          <span class="play"><svg viewBox="0 0 10 12" fill="#3A241E" aria-hidden="true"><path d="M0 0.6v10.8a.6.6 0 0 0 .93.5l8.5-5.4a.6.6 0 0 0 0-1L.93.1A.6.6 0 0 0 0 .6z"/></svg></span>
           릴스 보기 <span class="arr">↗</span>
         </a>
-        ${products ? `<div class="prod-label">릴스에 나온 제품</div>${products}` : ""}
+        ${products ? `<div class="in-card">${products}</div>` : ""}
       </div>
     </article>`;
   }
 
-  function indexHTML(reel){
-    const products = (reel.products || []).map(p => `
-      <div class="p-card">
-        <div class="prod-main">
-          <p class="prod-name">${esc(p.name)}</p>
-          ${p.desc ? `<p class="prod-desc">${esc(p.desc)}</p>` : ""}
-        </div>
-        <div class="prod-side">
-          ${badgeHTML(p)}
-          <a class="btn-view solid" href="${esc(p.url)}" target="_blank" rel="noopener">보러가기 <span class="arr">↗</span></a>
-        </div>
-      </div>`).join("");
-
-    return `<article class="idx-item reveal" data-cat="${esc(reel.cat || "all")}">
-      <div class="idx-top">
-        <span class="idx-no">${esc(reel.no)}</span>
-        <div class="idx-thumb">${thumbHTML(reel)}</div>
-        <div class="idx-info">
-          <div class="idx-meta">
-            ${reel.isNew ? `<span class="mini-new">NEW</span>` : ""}
-            <span>${esc(reel.date)}</span>
-          </div>
-          <h3 class="idx-title">${esc(reel.title)}</h3>
-          <p class="idx-desc">${esc(reel.desc)}</p>
-          <a class="btn-watch-sm" href="${esc(reel.reelUrl)}" target="_blank" rel="noopener">
-            릴스 <span class="arr">↗</span>
-          </a>
+  function mediaCardHTML(reel){
+    const products = (reel.products || []).map(p => productBarHTML(p, reel.art)).join("");
+    return `<article class="media-card reveal" data-cat="${esc(reel.cat || "all")}">
+      <div class="media-top">
+        <div class="media-thumb">${thumbHTML(reel)}</div>
+        <div class="media-info">
+          <h3 class="media-title">${esc(reel.title)}</h3>
+          <a class="btn-reel" href="${esc(reel.reelUrl)}" target="_blank" rel="noopener">릴스 <span class="arr">↗</span></a>
         </div>
       </div>
-      ${products ? `<div class="idx-products">${products}</div>` : ""}
+      ${products}
     </article>`;
   }
 
   const featuredEl = document.getElementById("featured");
-  const indexEl = document.getElementById("index");
+  const stackEl = document.getElementById("stack");
   const emptyEl = document.getElementById("empty");
-  const countEl = document.getElementById("count");
   const filtersEl = document.getElementById("filters");
 
   let active = "all";
@@ -891,7 +670,7 @@ const FILTERS = [
   }
 
   function applyFilter(){
-    const items = document.querySelectorAll("#featured [data-cat], #index [data-cat]");
+    const items = document.querySelectorAll("#featured [data-cat], #stack [data-cat]");
     let shown = 0;
     items.forEach(el => {
       const ok = active === "all" || el.dataset.cat === active;
@@ -899,8 +678,8 @@ const FILTERS = [
       if (ok) shown++;
     });
     featuredEl.hidden = !document.querySelector("#featured [data-cat]:not([hidden])");
+    stackEl.hidden = !document.querySelector("#stack [data-cat]:not([hidden])");
     emptyEl.hidden = shown !== 0;
-    countEl.textContent = countText(shown);
   }
 
   function render(){
@@ -908,7 +687,7 @@ const FILTERS = [
     const head = list[0];
     const rest = list.slice(1);
     featuredEl.innerHTML = head ? featuredHTML(head) : "";
-    indexEl.innerHTML = rest.map(indexHTML).join("");
+    stackEl.innerHTML = rest.map(mediaCardHTML).join("");
     renderFilters();
     applyFilter();
   }
