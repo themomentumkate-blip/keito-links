@@ -1,6 +1,6 @@
 # keito-links · @kateoh.keito
 
-The Reel Edit — a mobile-first link-in-bio page for **@kateoh.keito**.
+릴스 에디트 — a mobile-first Korean link-in-bio page for **@kateoh.keito**.
 Every reel and product on the page is rendered from one list at the top of `index.html`.
 
 - **Live:** https://themomentumkate-blip.github.io/keito-links/
@@ -16,20 +16,20 @@ Each reel looks like this:
 {
   no: "01",                 // card number shown on the cover ("01", "02", …)
   isNew: true,              // shows the NEW pill (optional)
-  date: "Dec 2026",         // month label
+  date: "2026.12",          // month label
   cat: "skincare",          // "skincare" | "devices" | "amazon"  (filter pills)
   title: "…",               // reel / video title
   desc: "…",                // one-line description
-  reelUrl: "https://…",     // link on "Watch the reel ↗" / "Watch ↗"
+  reelUrl: "https://…",     // link on "릴스 보기 ↗" / "릴스 ↗"
   thumb: "",                // optional cover image, e.g. "assets/reel-01.jpg"
   art: "art-01",            // fallback CSS cover when thumb is empty (art-01 / art-02 / art-03)
   products: [
     {
       name: "Product name",
       desc: "Short note",
-      url: "https://…",     // link on "View ↗"
-      badge: "100+/10",     // optional pill ("100+/10", "must-have", …)
-      badgeTone: "ink"      // "ink" = deep brown pill, "pink" = muted pink pill
+      url: "https://…",     // link on "보러가기 ↗"
+      badge: "재구매 100+",  // optional pill ("재구매 100+", "필수템", …)
+      badgeTone: "ink"      // "ink" = espresso pill, "pink" = dusty rose pill
     }
   ]
 }
@@ -53,6 +53,6 @@ git add -A && git commit -m "Update reels" && git push
 
 ## Design notes
 
-- Palette: muted dusty blush `#F6ECEE → #FAF3F4`, crisp white cards, deep espresso brown `#3D2B24 / #4A342C` accents, taupe secondary `#7D6760`.
+- Palette (grown-up “어른언니” editorial): warm oat-linen `#F8F4F0 → #F4EFEA`, ivory cards `#FFFFFF / #FCFBF9`, deep espresso ink & CTAs `#2B1E18 / #3B2A22`, restrained dusty rose `#EAD9D9 / #DFC9C9` accent, muted taupe `#76635B`.
 - Type: Playfair Display (italic serif accents) + Pretendard (KR/EN body).
 - Pure static HTML/CSS/JS — no build step, no dependencies other than Google Fonts + Pretendard CDN.

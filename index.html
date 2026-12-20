@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>@kateoh.keito · The Reel Edit</title>
-<meta name="description" content="California · Curated Beauty & Real Life — products from Kate's reels, tested and loved. @kateoh.keito">
-<meta name="theme-color" content="#F6ECEE">
-<meta property="og:title" content="@kateoh.keito · The Reel Edit">
-<meta property="og:description" content="California · Curated Beauty & Real Life — products from my reels, tested & loved 🤍">
+<title>@kateoh.keito · 릴스 에디트</title>
+<meta name="description" content="캘리포니아 · 데일리 뷰티 & 라이프 — 릴스에 소개한 제품을 직접 써보고 고른 셀렉션. @kateoh.keito">
+<meta name="theme-color" content="#F8F4F0">
+<meta property="og:title" content="@kateoh.keito · 릴스 에디트">
+<meta property="og:description" content="캘리포니아 · 데일리 뷰티 & 라이프 — 직접 써보고 고른 데일리 픽">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%233D2B24'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='36' text-anchor='middle' fill='%23FAF3F4'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232B1E18'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='36' text-anchor='middle' fill='%23FAF6F0'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
@@ -26,7 +26,7 @@ const REELS = [
   {
     no: "01",
     isNew: true,
-    date: "Dec 2026",
+    date: "2026.12",
     cat: "skincare",
     title: "구슬이 브론징 펄 데일리 메이크업",
     desc: "은은한 광채가 도는 데일리 치크 & 브론저",
@@ -38,14 +38,14 @@ const REELS = [
         name: "Nu Skin Bronzing Pearls (구슬이)",
         desc: "15년째 쓰는 최애템 · 자연스러운 윤광",
         url: "https://itskeito.com",
-        badge: "100+/10",
+        badge: "재구매 100+",
         badgeTone: "ink"
       }
     ]
   },
   {
     no: "02",
-    date: "Dec 2026",
+    date: "2026.12",
     cat: "devices",
     title: "껌딱지 두피 풀고 얼굴 리프팅 1분 컷",
     desc: "두피 순환부터 풀어주는 아침 1분 루틴",
@@ -57,14 +57,14 @@ const REELS = [
         name: "ageLOC WellSpa iO",
         desc: "붓기 · 순환 · 라인 케어",
         url: "https://itskeito.com",
-        badge: "must-have",
+        badge: "필수템",
         badgeTone: "pink"
       }
     ]
   },
   {
     no: "03",
-    date: "Dec 2026",
+    date: "2026.12",
     cat: "amazon",
     title: "내돈내산 데일리 뷰티 · 홈 추천템",
     desc: "아마존에서 직접 쓰고 고른 리스트",
@@ -84,31 +84,33 @@ const REELS = [
 ];
 
 const FILTERS = [
-  { key: "all",      label: "All" },
-  { key: "skincare", label: "Skincare & Makeup" },
-  { key: "devices",  label: "Devices" },
-  { key: "amazon",   label: "Amazon" }
+  { key: "all",      label: "전체" },
+  { key: "skincare", label: "스킨케어 · 메이크업" },
+  { key: "devices",  label: "뷰티 디바이스" },
+  { key: "amazon",   label: "아마존" }
 ];
 </script>
 
 <style>
   :root{
-    --bg-top:#F8EFF0;
-    --bg-mid:#F6ECEE;
-    --bg-end:#FAF3F4;
+    --bg-top:#F8F4F0;
+    --bg-mid:#F6F1EC;
+    --bg-end:#F4EFEA;
     --card:#FFFFFF;
-    --ink:#3D2B24;
-    --ink-soft:#4A342C;
-    --muted:#7D6760;
-    --faint:#A8928B;
-    --line:rgba(61,43,36,0.10);
-    --line-soft:rgba(61,43,36,0.07);
-    --pink:#EEDDE0;
-    --pink-soft:#F4E8EA;
-    --pink-deep:#D9BCC2;
-    --cream:#FAF3F1;
-    --shadow:0 22px 46px -18px rgba(61,43,36,0.22), 0 4px 14px rgba(61,43,36,0.05);
-    --shadow-soft:0 10px 26px -14px rgba(61,43,36,0.18);
+    --card-warm:#FCFBF9;
+    --ink:#2B1E18;
+    --ink-soft:#3B2A22;
+    --muted:#76635B;
+    --faint:#A18E85;
+    --line:rgba(47,33,27,0.11);
+    --line-soft:rgba(47,33,27,0.07);
+    --pink:#EAD9D9;
+    --pink-soft:#F2E9E7;
+    --pink-deep:#DFC9C9;
+    --cream:#FAF6F0;
+    --ivory:#FCFBF9;
+    --shadow:0 24px 48px -20px rgba(43,30,24,0.20), 0 4px 14px rgba(43,30,24,0.04);
+    --shadow-soft:0 10px 26px -16px rgba(43,30,24,0.16);
     --serif:"Playfair Display", "Times New Roman", serif;
     --sans:"Pretendard Variable", Pretendard, "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif;
   }
@@ -120,9 +122,9 @@ const FILTERS = [
     font-family:var(--sans);
     color:var(--ink);
     background:
-      radial-gradient(120% 60% at 50% -6%, rgba(255,255,255,0.85) 0%, rgba(255,255,255,0) 58%),
-      radial-gradient(80% 45% at 100% 32%, rgba(238,221,224,0.55) 0%, rgba(238,221,224,0) 70%),
-      linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 34%, var(--bg-end) 100%);
+      radial-gradient(120% 55% at 50% -8%, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0) 60%),
+      radial-gradient(70% 40% at 100% 30%, rgba(234,217,217,0.40) 0%, rgba(234,217,217,0) 72%),
+      linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 38%, var(--bg-end) 100%);
     min-height:100vh;
     -webkit-font-smoothing:antialiased;
     line-height:1.5;
@@ -132,6 +134,7 @@ const FILTERS = [
   a{ color:inherit; text-decoration:none; }
   button{ font:inherit; color:inherit; border:0; background:none; cursor:pointer; }
   img{ display:block; max-width:100%; }
+  ::selection{ background:var(--pink); color:var(--ink); }
 
   .wrap{
     width:100%;
@@ -150,9 +153,9 @@ const FILTERS = [
     border-radius:50%;
     background:
       radial-gradient(circle at 30% 26%, #FFFFFF 0%, rgba(255,255,255,0) 48%),
-      linear-gradient(150deg, #F3E4E6 0%, #E7CDD2 55%, #C9A39E 100%);
+      linear-gradient(150deg, #F4ECE6 0%, #E5D4D0 55%, #B68F8A 100%);
     border:3px solid #FFFFFF;
-    box-shadow:0 16px 30px -14px rgba(61,43,36,0.35);
+    box-shadow:0 16px 30px -14px rgba(43,30,24,0.28);
     display:flex; align-items:center; justify-content:center;
     overflow:hidden;
   }
@@ -176,21 +179,19 @@ const FILTERS = [
     line-height:1.15;
   }
   .tagline{
-    margin:8px 0 0;
-    font-family:var(--serif);
-    font-style:italic;
-    font-weight:500;
-    font-size:19px;
-    letter-spacing:0.005em;
+    margin:9px 0 0;
+    font-family:var(--sans);
+    font-weight:440;
+    font-size:17px;
+    letter-spacing:0.05em;
     color:var(--ink-soft);
-    line-height:1.35;
+    line-height:1.4;
   }
   .cats{
     margin:8px 0 0;
-    font-size:12.5px;
-    font-weight:560;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
+    font-size:12px;
+    font-weight:540;
+    letter-spacing:0.1em;
     color:var(--muted);
   }
   .pick-pill{
@@ -200,20 +201,19 @@ const FILTERS = [
     margin:16px 0 0;
     padding:8px 15px 8px 12px;
     border-radius:999px;
-    background:rgba(255,255,255,0.72);
+    background:rgba(255,255,255,0.80);
     border:1px solid var(--line);
-    box-shadow:0 6px 18px -12px rgba(61,43,36,0.28);
-    font-size:10.5px;
-    font-weight:660;
-    letter-spacing:0.045em;
-    text-transform:uppercase;
+    box-shadow:0 8px 20px -14px rgba(43,30,24,0.24);
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:0.07em;
     color:var(--ink-soft);
     white-space:nowrap;
     backdrop-filter:blur(6px);
     -webkit-backdrop-filter:blur(6px);
   }
   .pick-pill .dot{
-    width:7px; height:7px; border-radius:50%;
+    width:6px; height:6px; border-radius:50%;
     background:var(--ink-soft);
     flex:none;
   }
@@ -241,10 +241,10 @@ const FILTERS = [
   .quick .primary{
     background:var(--ink);
     color:var(--cream);
-    box-shadow:0 12px 22px -14px rgba(61,43,36,0.6);
+    box-shadow:0 12px 22px -14px rgba(43,30,24,0.55);
   }
   .quick .secondary{
-    background:rgba(255,255,255,0.78);
+    background:var(--card-warm);
     border:1px solid var(--line);
     color:var(--ink);
   }
@@ -253,7 +253,7 @@ const FILTERS = [
   /* Filter pills */
   .filters{
     display:flex;
-    gap:7px;
+    gap:6px;
     margin:22px -20px 0;
     padding:2px 20px 4px;
     overflow-x:auto;
@@ -263,13 +263,13 @@ const FILTERS = [
   .filters::-webkit-scrollbar{ display:none; }
   .fchip{
     flex:none;
-    padding:8px 11px;
+    padding:8px 10px;
     border-radius:999px;
     font-size:12px;
     font-weight:620;
     letter-spacing:0.01em;
     color:var(--muted);
-    background:rgba(255,255,255,0.6);
+    background:rgba(252,251,249,0.72);
     border:1px solid var(--line-soft);
     transition:background .2s ease, color .2s ease, border-color .2s ease;
     -webkit-tap-highlight-color:transparent;
@@ -289,20 +289,18 @@ const FILTERS = [
   }
   .sec-head h2{
     margin:0;
-    font-family:var(--serif);
-    font-style:italic;
-    font-weight:500;
-    font-size:17px;
-    letter-spacing:0.01em;
+    font-family:var(--sans);
+    font-weight:620;
+    font-size:14.5px;
+    letter-spacing:0.15em;
     color:var(--ink);
     white-space:nowrap;
   }
   .sec-head .rule{ flex:1; height:1px; background:var(--line); }
   .sec-head .count{
     font-size:11px;
-    font-weight:620;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
+    font-weight:560;
+    letter-spacing:0.07em;
     color:var(--faint);
     white-space:nowrap;
   }
@@ -311,7 +309,7 @@ const FILTERS = [
   .featured{
     background:var(--card);
     border:1px solid var(--line);
-    border-radius:26px;
+    border-radius:22px;
     box-shadow:var(--shadow);
     overflow:hidden;
   }
@@ -319,7 +317,7 @@ const FILTERS = [
     position:relative;
     aspect-ratio:16 / 10;
     margin:10px;
-    border-radius:18px;
+    border-radius:16px;
     overflow:hidden;
     isolation:isolate;
   }
@@ -345,7 +343,7 @@ const FILTERS = [
   .cover-date{
     padding:5px 10px 4px;
     border-radius:999px;
-    background:rgba(255,255,255,0.82);
+    background:rgba(252,251,249,0.86);
     color:var(--ink-soft);
     font-size:11px;
     font-weight:640;
@@ -358,7 +356,7 @@ const FILTERS = [
     width:36px; height:36px;
     display:flex; align-items:center; justify-content:center;
     border-radius:50%;
-    background:rgba(250,243,241,0.9);
+    background:rgba(252,251,249,0.92);
     color:var(--ink);
     font-family:var(--serif);
     font-style:italic;
@@ -375,6 +373,7 @@ const FILTERS = [
     letter-spacing:-0.035em;
     line-height:1.24;
     color:var(--ink);
+    text-wrap:balance;
   }
   .feat-body .desc{
     margin:7px 0 0;
@@ -382,6 +381,7 @@ const FILTERS = [
     color:var(--muted);
     line-height:1.55;
     letter-spacing:-0.005em;
+    text-wrap:pretty;
   }
   .btn-watch{
     display:inline-flex;
@@ -395,7 +395,7 @@ const FILTERS = [
     font-size:13.5px;
     font-weight:700;
     letter-spacing:0.01em;
-    box-shadow:0 14px 26px -16px rgba(61,43,36,0.7);
+    box-shadow:0 14px 26px -16px rgba(43,30,24,0.65);
     transition:transform .18s ease, box-shadow .18s ease;
     -webkit-tap-highlight-color:transparent;
   }
@@ -413,10 +413,9 @@ const FILTERS = [
   .prod-label{
     display:flex; align-items:center; gap:10px;
     margin:20px 0 4px;
-    font-size:10.5px;
-    font-weight:680;
-    letter-spacing:0.16em;
-    text-transform:uppercase;
+    font-size:11px;
+    font-weight:620;
+    letter-spacing:0.1em;
     color:var(--faint);
   }
   .prod-label::after{
@@ -455,6 +454,7 @@ const FILTERS = [
     line-height:1.55;
     color:var(--muted);
     letter-spacing:-0.003em;
+    text-wrap:pretty;
   }
   .prod-side{
     flex:none;
@@ -486,7 +486,7 @@ const FILTERS = [
     padding:7px 13px;
     border-radius:999px;
     background:var(--pink-soft);
-    border:1px solid rgba(61,43,36,0.08);
+    border:1px solid rgba(47,33,27,0.10);
     color:var(--ink-soft);
     font-size:12px;
     font-weight:720;
@@ -498,8 +498,8 @@ const FILTERS = [
   .btn-view:active{ transform:scale(0.97); }
   .btn-view .arr{ font-size:10.5px; opacity:.75; }
   .btn-view.solid{
-    background:var(--ink-soft);
-    border-color:var(--ink-soft);
+    background:var(--ink);
+    border-color:var(--ink);
     color:var(--cream);
   }
   .btn-view.solid .arr{ opacity:.8; }
@@ -533,9 +533,9 @@ const FILTERS = [
     flex:none;
     position:relative;
     width:78px; height:78px;
-    border-radius:18px;
+    border-radius:16px;
     overflow:hidden;
-    box-shadow:0 12px 22px -14px rgba(61,43,36,0.45);
+    box-shadow:0 12px 22px -14px rgba(43,30,24,0.36);
     isolation:isolate;
   }
   .idx-thumb .thumb-art{ position:absolute; inset:0; }
@@ -565,12 +565,14 @@ const FILTERS = [
     letter-spacing:-0.03em;
     line-height:1.3;
     color:var(--ink);
+    text-wrap:balance;
   }
   .idx-desc{
     margin:4px 0 0;
     font-size:12.75px;
     line-height:1.5;
     color:var(--muted);
+    text-wrap:pretty;
   }
   .btn-watch-sm{
     display:inline-flex;
@@ -579,7 +581,7 @@ const FILTERS = [
     margin-top:10px;
     padding:6px 12px 6px 11px;
     border-radius:999px;
-    border:1px solid rgba(61,43,36,0.28);
+    border:1px solid rgba(47,33,27,0.24);
     color:var(--ink);
     font-size:11.5px;
     font-weight:700;
@@ -588,7 +590,6 @@ const FILTERS = [
     -webkit-tap-highlight-color:transparent;
   }
   .btn-watch-sm:active{ transform:scale(0.97); }
-  .btn-watch-sm .tri{ font-size:8px; color:var(--ink-soft); }
   .btn-watch-sm .arr{ font-size:10px; opacity:.7; }
 
   .idx-products{
@@ -601,9 +602,9 @@ const FILTERS = [
     align-items:center;
     gap:10px;
     padding:13px 13px 13px 15px;
-    background:var(--card);
+    background:var(--card-warm);
     border:1px solid var(--line);
-    border-radius:16px;
+    border-radius:14px;
     box-shadow:var(--shadow-soft);
   }
   .p-card .prod-main{ flex:1; min-width:0; }
@@ -618,7 +619,7 @@ const FILTERS = [
 
   /* ---------- Thumb art (CSS-only covers, swap via thumb:"assets/…") ---------- */
   .thumb-art{
-    background:#E9D8DA;
+    background:#E8DCD5;
     position:relative;
     overflow:hidden;
   }
@@ -628,30 +629,30 @@ const FILTERS = [
     background:linear-gradient(150deg, rgba(255,255,255,0.34) 0%, rgba(255,255,255,0) 42%);
     pointer-events:none;
   }
-  /* 01 — bronzing pearls: warm champagne blush with soft pearls */
+  /* 01 — bronzing pearls: warm champagne linen with ivory pearls */
   .art-01{
     background:
-      radial-gradient(circle at 26% 34%, #FFFDFB 0%, #F6E3DC 7%, rgba(246,227,220,0) 8.5%),
-      radial-gradient(circle at 50% 27%, #FFFDFB 0%, #EFD3C8 8%, rgba(239,211,200,0) 9.5%),
-      radial-gradient(circle at 73% 39%, #FFFDFB 0%, #F2D8CD 7.5%, rgba(242,216,205,0) 9%),
-      radial-gradient(circle at 39% 58%, #FFFDFB 0%, #EBC8BC 9%, rgba(235,200,188,0) 10.5%),
-      radial-gradient(circle at 66% 63%, #FFFDFB 0%, #E6BEAF 8.5%, rgba(230,190,175,0) 10%),
-      radial-gradient(circle at 86% 70%, #FFFDFB 0%, #F0D2C6 6%, rgba(240,210,198,0) 7.5%),
-      linear-gradient(150deg, #F3E2DC 0%, #E3C2B7 52%, #C99C93 100%);
+      radial-gradient(circle at 26% 34%, #FFFBF6 0%, #F3E2D6 7%, rgba(243,226,214,0) 8.5%),
+      radial-gradient(circle at 50% 27%, #FFFBF6 0%, #EBD4C4 8%, rgba(235,212,196,0) 9.5%),
+      radial-gradient(circle at 73% 39%, #FFFBF6 0%, #EFDACA 7.5%, rgba(239,218,202,0) 9%),
+      radial-gradient(circle at 39% 58%, #FFFBF6 0%, #E5C8B7 9%, rgba(229,200,183,0) 10.5%),
+      radial-gradient(circle at 66% 63%, #FFFBF6 0%, #DDB9A6 8.5%, rgba(221,185,166,0) 10%),
+      radial-gradient(circle at 86% 70%, #FFFBF6 0%, #EAD0C0 6%, rgba(234,208,192,0) 7.5%),
+      linear-gradient(150deg, #F0E4DA 0%, #DCC4B5 52%, #B39181 100%);
   }
-  /* 02 — wellspa iO: dusty rose with circulation ripples */
+  /* 02 — wellspa iO: dusty rose-mauve with circulation ripples */
   .art-02{
     background:
-      repeating-radial-gradient(circle at 62% 44%, rgba(255,255,255,0) 0 10px, rgba(255,255,255,0.42) 11px 12px, rgba(255,255,255,0) 13px 22px),
-      radial-gradient(circle at 62% 44%, rgba(255,255,255,0.72) 0%, rgba(255,255,255,0) 34%),
-      linear-gradient(150deg, #EDDADC 0%, #D9B7BE 52%, #A87E86 100%);
+      repeating-radial-gradient(circle at 62% 44%, rgba(255,251,246,0) 0 10px, rgba(255,251,246,0.40) 11px 12px, rgba(255,251,246,0) 13px 22px),
+      radial-gradient(circle at 62% 44%, rgba(255,251,246,0.68) 0%, rgba(255,251,246,0) 34%),
+      linear-gradient(150deg, #EAD9D9 0%, #D6BFBF 52%, #9F7F83 100%);
   }
   /* 03 — amazon storefront: warm linen with fine editorial stripes */
   .art-03{
     background:
-      repeating-linear-gradient(115deg, rgba(255,255,255,0.30) 0 1px, rgba(255,255,255,0) 1px 13px),
-      radial-gradient(circle at 78% 22%, rgba(255,255,255,0.65) 0%, rgba(255,255,255,0) 36%),
-      linear-gradient(150deg, #F6EEE7 0%, #E8D6C8 55%, #CBB09E 100%);
+      repeating-linear-gradient(115deg, rgba(47,33,27,0.055) 0 1px, rgba(47,33,27,0) 1px 13px),
+      radial-gradient(circle at 78% 22%, rgba(255,255,255,0.62) 0%, rgba(255,255,255,0) 36%),
+      linear-gradient(150deg, #F4EDE4 0%, #E5D5C6 55%, #BFA28D 100%);
   }
 
   /* ---------- Footer ---------- */
@@ -692,8 +693,8 @@ const FILTERS = [
     font-size:13px;
     color:var(--muted);
     border:1px dashed var(--line);
-    border-radius:20px;
-    background:rgba(255,255,255,0.5);
+    border-radius:18px;
+    background:rgba(252,251,249,0.7);
   }
   [hidden]{ display:none !important; }
 
@@ -704,6 +705,18 @@ const FILTERS = [
     .reveal:nth-child(3){ animation-delay:.12s; }
     .reveal:nth-child(4){ animation-delay:.18s; }
     @keyframes rise{ from{ opacity:0; transform:translateY(12px); } to{ opacity:1; transform:none; } }
+  }
+
+  /* Subtle desktop hover states — quiet, editorial */
+  @media (hover: hover){
+    .quick .primary:hover{ background:#3B2A22; }
+    .quick .secondary:hover{ border-color:rgba(47,33,27,0.22); }
+    .fchip:hover{ border-color:rgba(47,33,27,0.22); }
+    .btn-watch:hover{ background:#3B2A22; }
+    .btn-view:hover{ background:var(--pink); border-color:var(--pink-deep); }
+    .btn-view.solid:hover{ background:#3B2A22; border-color:#3B2A22; }
+    .btn-watch-sm:hover{ background:var(--ink); color:var(--cream); }
+    .btn-ig:hover{ background:var(--ivory); }
   }
 
   @media (min-width: 520px){
@@ -722,42 +735,42 @@ const FILTERS = [
       <!-- 프로필 사진을 넣고 싶으면: <img src="assets/avatar.jpg" alt=""> -->
     </div>
     <h1 class="handle">@kateoh.keito</h1>
-    <p class="tagline">California · Curated Beauty &amp; Real Life</p>
-    <p class="cats">Beauty · Wellness · Daily Favorites</p>
-    <div class="pick-pill"><span class="dot"></span>MY ACTUAL DAILY PICKS — tested &amp; loved 🤍</div>
+    <p class="tagline">캘리포니아 · 데일리 뷰티 &amp; 라이프</p>
+    <p class="cats">뷰티 · 웰니스 · 데일리 페이보릿</p>
+    <div class="pick-pill"><span class="dot"></span>직접 써보고 고른 데일리 픽</div>
 
-    <nav class="quick" aria-label="Quick links">
+    <nav class="quick" aria-label="퀵 링크">
       <a class="primary" href="https://itskeito.com" target="_blank" rel="noopener">KEITO SHOP <span class="arr">↗</span></a>
-      <a class="secondary" href="https://www.amazon.com/shop/w.kateoh" target="_blank" rel="noopener">Amazon Storefront <span class="arr">↗</span></a>
+      <a class="secondary" href="https://www.amazon.com/shop/w.kateoh" target="_blank" rel="noopener">아마존 스토어프론트 <span class="arr">↗</span></a>
     </nav>
   </header>
 
   <!-- ===== Category filters ===== -->
-  <div class="filters" id="filters" role="group" aria-label="Filter reels by category"></div>
+  <div class="filters" id="filters" role="group" aria-label="카테고리로 릴스 보기"></div>
 
   <!-- ===== Reel content (rendered from REELS above) ===== -->
-  <section aria-label="Reels and products">
+  <section aria-label="릴스와 제품">
     <div class="sec-head reveal">
-      <h2>The Reel Edit</h2>
+      <h2>릴스 에디트</h2>
       <span class="rule"></span>
       <span class="count" id="count"></span>
     </div>
     <div id="featured"></div>
     <div id="index" class="index"></div>
-    <div id="empty" class="empty" hidden>이 카테고리에는 아직 글이 없어요 🤍</div>
+    <div id="empty" class="empty" hidden>이 카테고리에는 아직 글이 없어요</div>
   </section>
 
   <!-- ===== Footer ===== -->
   <footer class="footer reveal">
     <a class="btn-ig" href="https://www.instagram.com/kateoh.keito/" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#3D2B24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#2B1E18" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/>
         <circle cx="12" cy="12" r="4.4"/>
-        <circle cx="17.4" cy="6.6" r="1.1" fill="#3D2B24" stroke="none"/>
+        <circle cx="17.4" cy="6.6" r="1.1" fill="#2B1E18" stroke="none"/>
       </svg>
-      Instagram · @kateoh.keito
+      인스타그램 · @kateoh.keito
     </a>
-    <p class="foot-note">kateoh.keito · itskeito.com 🤍</p>
+    <p class="foot-note">kateoh.keito · itskeito.com</p>
   </footer>
 
 </main>
@@ -767,7 +780,7 @@ const FILTERS = [
   const esc = s => String(s == null ? "" : s)
     .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 
-  const countText = n => String(n).padStart(2, "0") + (n === 1 ? " entry" : " entries");
+  const countText = n => "총 " + String(n).padStart(2, "0") + "건";
 
   function thumbHTML(reel, cls){
     if (reel.thumb) return `<img src="${esc(reel.thumb)}" alt="${esc(reel.title)}" loading="lazy">`;
@@ -788,7 +801,7 @@ const FILTERS = [
     const idx = `<span class="prod-idx">${i + 1}</span>`;
     const side = `<div class="prod-side">
         ${badgeHTML(p)}
-        <a class="btn-view${solid ? " solid" : ""}" href="${esc(p.url)}" target="_blank" rel="noopener">View <span class="arr">↗</span></a>
+        <a class="btn-view${solid ? " solid" : ""}" href="${esc(p.url)}" target="_blank" rel="noopener">보러가기 <span class="arr">↗</span></a>
       </div>`;
     return `<div class="prod-row">
       ${opts && opts.noIdx ? "" : idx}
@@ -815,10 +828,10 @@ const FILTERS = [
         <h3>${esc(reel.title)}</h3>
         <p class="desc">${esc(reel.desc)}</p>
         <a class="btn-watch" href="${esc(reel.reelUrl)}" target="_blank" rel="noopener">
-          <span class="play"><svg viewBox="0 0 10 12" fill="#3D2B24" aria-hidden="true"><path d="M0 0.6v10.8a.6.6 0 0 0 .93.5l8.5-5.4a.6.6 0 0 0 0-1L.93.1A.6.6 0 0 0 0 .6z"/></svg></span>
-          Watch the reel <span class="arr">↗</span>
+          <span class="play"><svg viewBox="0 0 10 12" fill="#2B1E18" aria-hidden="true"><path d="M0 0.6v10.8a.6.6 0 0 0 .93.5l8.5-5.4a.6.6 0 0 0 0-1L.93.1A.6.6 0 0 0 0 .6z"/></svg></span>
+          릴스 보기 <span class="arr">↗</span>
         </a>
-        ${products ? `<div class="prod-label">Products in this reel</div>${products}` : ""}
+        ${products ? `<div class="prod-label">릴스에 나온 제품</div>${products}` : ""}
       </div>
     </article>`;
   }
@@ -832,7 +845,7 @@ const FILTERS = [
         </div>
         <div class="prod-side">
           ${badgeHTML(p)}
-          <a class="btn-view solid" href="${esc(p.url)}" target="_blank" rel="noopener">View <span class="arr">↗</span></a>
+          <a class="btn-view solid" href="${esc(p.url)}" target="_blank" rel="noopener">보러가기 <span class="arr">↗</span></a>
         </div>
       </div>`).join("");
 
@@ -848,7 +861,7 @@ const FILTERS = [
           <h3 class="idx-title">${esc(reel.title)}</h3>
           <p class="idx-desc">${esc(reel.desc)}</p>
           <a class="btn-watch-sm" href="${esc(reel.reelUrl)}" target="_blank" rel="noopener">
-            <span class="tri">▶</span> Watch <span class="arr">↗</span>
+            릴스 <span class="arr">↗</span>
           </a>
         </div>
       </div>
