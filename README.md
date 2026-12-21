@@ -73,7 +73,7 @@ git add -A && git commit -m "Update link page" && git push
 
 ## Design notes
 
-- Palette (white base + darker espresso brown + muted light pink accent): pure white `#FFFFFF` page & cards, whisper-light warm tint `#FBF8F8` for bar thumb tiles, deep espresso ink `#1F110C` / `#261510`, secondary `#6B5852`, muted blush accent `#EFE0E3` / `#F5EAEC` / `#E9D3D8`, hairline borders `rgba(31,17,12,0.08)`.
+- Palette (white base + dark charcoal gray + muted light pink accent): pure white `#FFFFFF` page & cards, whisper-light neutral tint `#FAFAFA` for hover, dark charcoal ink `#222222` / `#2A2A2C`, secondary gray `#6E6E73`, faint gray `#86868B`, muted blush accent `#EFE0E3` / `#F5EAEC` / `#E9D3D8` (active tab, icon badges, dot dividers, `NEW` pill, marquee), neutral hairline borders `#ECECEC` / `#F2F2F2` / `#E5E5E7`.
 - Type: Plus Jakarta Sans 300–600 (Latin & numbers) + Pretendard Variable (Korean) — thin, airy weights only (`400`–`500` on the page, never bold).
 - Layout: sticky top with a scrolling muted-pink marquee bar + compact profile row (K. avatar, handle, 1-line bio, Instagram round button) + 3-tab bar (equal-width pill tabs, active pill `#F5EAEC` with a `#E9D3D8` hairline ring), then centered section titles and `· · ·` dot dividers between blocks: 2-column cards (`grid2`), wide link bars (`bars`), tutorial rows (`guides`), and 3-column cards with a 1-line sub (`grid3`).
 - Pure static HTML/CSS/JS — no build step, no dependencies other than Google Fonts + Pretendard CDN.

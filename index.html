@@ -10,7 +10,7 @@
 <meta property="og:title" content="@kateoh.keito">
 <meta property="og:description" content="캘리포니아 · 데일리 뷰티 &amp; 웰니스 셀렉트">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23F5EAEC'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-weight='500' font-size='34' letter-spacing='-1' text-anchor='middle' fill='%231F110C'%3EK.%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23F5EAEC'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-weight='500' font-size='34' letter-spacing='-1' text-anchor='middle' fill='%23222222'%3EK.%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300..600&display=swap" rel="stylesheet">
@@ -249,21 +249,21 @@ const WORK_SECTIONS = [
   :root{
     --bg:#FFFFFF;
     --card:#FFFFFF;
-    --tint:#FBF8F8;
-    --ink:#1F110C;
-    --ink-soft:#261510;
-    --muted:#6B5852;
-    --faint:#9A8882;
-    --line:rgba(31,17,12,0.08);
-    --line-soft:rgba(31,17,12,0.055);
-    --line-strong:rgba(31,17,12,0.14);
+    --tint:#FAFAFA;
+    --ink:#222222;
+    --ink-soft:#2A2A2C;
+    --muted:#6E6E73;
+    --faint:#86868B;
+    --line:#ECECEC;
+    --line-soft:#F2F2F2;
+    --line-strong:#E5E5E7;
     --rose:#EFE0E3;
     --rose-soft:#F5EAEC;
     --rose-deep:#E9D3D8;
     --dot:#DCC6CC;
-    --shadow:0 18px 38px -28px rgba(31,17,12,0.20), 0 2px 8px rgba(31,17,12,0.035);
-    --shadow-sm:0 12px 26px -20px rgba(31,17,12,0.16), 0 1px 4px rgba(31,17,12,0.025);
-    --shadow-xs:0 8px 18px -16px rgba(31,17,12,0.16), 0 1px 3px rgba(31,17,12,0.02);
+    --shadow:0 18px 38px -28px rgba(34,34,34,0.20), 0 2px 8px rgba(34,34,34,0.035);
+    --shadow-sm:0 12px 26px -20px rgba(34,34,34,0.16), 0 1px 4px rgba(34,34,34,0.025);
+    --shadow-xs:0 8px 18px -16px rgba(34,34,34,0.16), 0 1px 3px rgba(34,34,34,0.02);
     --sans:"Plus Jakarta Sans", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif;
   }
 
@@ -297,7 +297,7 @@ const WORK_SECTIONS = [
   .marquee{
     overflow:hidden;
     background:var(--rose-soft);
-    border-bottom:1px solid rgba(31,17,12,0.045);
+    border-bottom:1px solid rgba(34,34,34,0.045);
   }
   .marquee-track{
     display:flex;
@@ -355,7 +355,7 @@ const WORK_SECTIONS = [
       radial-gradient(circle at 32% 24%, #FFFFFF 0%, rgba(255,255,255,0) 52%),
       linear-gradient(150deg, #FFFFFF 0%, #F7EEEF 52%, #EEDCDF 100%);
     border:2px solid #FFFFFF;
-    box-shadow:0 10px 20px -14px rgba(31,17,12,0.24), 0 0 0 1px rgba(31,17,12,0.07);
+    box-shadow:0 10px 20px -14px rgba(34,34,34,0.24), 0 0 0 1px rgba(34,34,34,0.07);
     display:flex; align-items:center; justify-content:center;
     overflow:hidden;
   }
@@ -394,7 +394,7 @@ const WORK_SECTIONS = [
     width:38px; height:38px;
     border-radius:50%;
     background:var(--rose-soft);
-    border:1px solid rgba(31,17,12,0.05);
+    border:1px solid rgba(34,34,34,0.05);
     display:flex; align-items:center; justify-content:center;
     color:var(--ink);
     transition:transform .18s ease, background .18s ease;
@@ -407,7 +407,7 @@ const WORK_SECTIONS = [
   .tabs-row{
     background:#FFFFFF;
     border-bottom:1px solid var(--line-soft);
-    box-shadow:0 10px 22px -24px rgba(31,17,12,0.18);
+    box-shadow:0 10px 22px -24px rgba(34,34,34,0.18);
   }
   .tabs{
     max-width:480px;
@@ -514,7 +514,7 @@ const WORK_SECTIONS = [
   /* 03 — amazon storefront: airy blush with fine diagonal lines */
   .art-03{
     background:
-      repeating-linear-gradient(115deg, rgba(31,17,12,0.04) 0 1px, rgba(31,17,12,0) 1px 12px),
+      repeating-linear-gradient(115deg, rgba(34,34,34,0.04) 0 1px, rgba(34,34,34,0) 1px 12px),
       radial-gradient(circle at 80% 20%, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 40%),
       linear-gradient(145deg, #FEF6F6 0%, #F8E6E8 55%, #EAD0D4 100%);
   }
@@ -641,14 +641,14 @@ const WORK_SECTIONS = [
     align-items:center;
     padding:5px 8px 4px;
     border-radius:999px;
-    background:rgba(255,255,255,0.88);
+    background:var(--rose-soft);
     color:var(--ink);
     font-size:8.5px;
     font-weight:500;
     letter-spacing:0.12em;
     text-transform:uppercase;
     line-height:1;
-    box-shadow:0 5px 12px -8px rgba(31,17,12,0.22);
+    box-shadow:0 5px 12px -8px rgba(34,34,34,0.22), inset 0 0 0 1px var(--rose-deep);
     backdrop-filter:blur(8px);
     -webkit-backdrop-filter:blur(8px);
   }
@@ -730,7 +730,7 @@ const WORK_SECTIONS = [
     align-items:center;
     justify-content:center;
     background:var(--rose-soft);
-    border:1px solid rgba(31,17,12,0.05);
+    border:1px solid rgba(34,34,34,0.05);
   }
   .bar-thumb.thumb-art::after{ border-radius:12px; }
   .bar-thumb .bar-mono{
@@ -753,7 +753,7 @@ const WORK_SECTIONS = [
     border-radius:50%;
     background:rgba(255,255,255,0.9);
     display:flex; align-items:center; justify-content:center;
-    box-shadow:0 4px 10px -6px rgba(31,17,12,0.22);
+    box-shadow:0 4px 10px -6px rgba(34,34,34,0.22);
   }
   .disc svg{ width:12px; height:12px; position:relative; z-index:1; }
   .disc.play svg{ width:9px; height:9px; margin-left:1px; }
@@ -793,7 +793,7 @@ const WORK_SECTIONS = [
     flex:none;
     width:48px; height:48px;
     border-radius:12px;
-    border:1px solid rgba(31,17,12,0.05);
+    border:1px solid rgba(34,34,34,0.05);
     isolation:isolate;
     display:flex;
     align-items:center;
@@ -873,7 +873,7 @@ const WORK_SECTIONS = [
   /* Subtle desktop hover states */
   @media (hover: hover){
     .g2-card:hover, .g3-card:hover, .bar:hover, .guide:hover{ border-color:var(--line-strong); }
-    .bar:hover, .guide:hover{ background:#FEFCFC; }
+    .bar:hover, .guide:hover{ background:var(--tint); }
     .icon-btn:hover{ background:var(--rose); }
     .tab:hover{ color:var(--ink); }
   }
