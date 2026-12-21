@@ -26,7 +26,7 @@
      bars  : full-width link bars (48px thumb + centered title)
      guides: full-width tutorial cards (48px art thumb + title + 1-line sub + arrow)
 
-   Three tabs share this file: SECTIONS (링크, #links), TUTORIALS (튜토리얼, #tutorials),
+   Three tabs share this file: SECTIONS (추천템, #links), TUTORIALS (튜토리얼, #tutorials),
    WORK_INTRO + WORK_SECTIONS (WORK WITH ME, #work).
 
    item fields
@@ -36,7 +36,7 @@
      url   : link destination (required)
      art   : built-in CSS art "art-01" … "art-12" (used when img is empty)
      img   : real photo path, e.g. "assets/bronzing-pearls.jpg"
-     icon  : bar thumb icon "monogram" | "mono" | "play" | "bag" | "chat" (bars only, optional)
+     icon  : bar thumb icon "monogram" | "mono" | "play" | "bag" | "chat" | "mail" | "ig" (bars only, optional)
      mono  : one-letter mark for icon "mono", e.g. "S." (bars only, optional)
 
    The first section appears right under the profile header.
@@ -226,6 +226,11 @@ const WORK_SECTIONS = [
         icon: "mono",
         mono: "M.",
         url: "https://tally.so/r/jePOkQ"
+      },
+      {
+        title: "MOUV. 팀 인스타그램 (@mouv.club_)",
+        icon: "ig",
+        url: "https://www.instagram.com/mouv.club_/"
       },
       {
         title: "브랜드 협업 · PR 문의",
@@ -949,7 +954,7 @@ const WORK_SECTIONS = [
   <!-- ===== Tabs (sticky, right under the profile row) ===== -->
   <nav class="tabs-row">
     <div class="tabs" role="tablist" aria-label="@kateoh.keito 페이지 탭">
-      <a class="tab is-active" id="tab-links" role="tab" href="#links" data-tab="links" aria-selected="true" aria-controls="panel-links">링크</a>
+      <a class="tab is-active" id="tab-links" role="tab" href="#links" data-tab="links" aria-selected="true" aria-controls="panel-links">추천템</a>
       <a class="tab" id="tab-tutorials" role="tab" href="#tutorials" data-tab="tutorials" aria-selected="false" aria-controls="panel-tutorials" tabindex="-1">튜토리얼</a>
       <a class="tab" id="tab-work" role="tab" href="#work" data-tab="work" aria-selected="false" aria-controls="panel-work" tabindex="-1">WORK WITH ME</a>
     </div>
@@ -957,7 +962,7 @@ const WORK_SECTIONS = [
 </header>
 
 <main class="wrap">
-  <!-- ===== Tab 1: 링크 (#links) ===== -->
+  <!-- ===== Tab 1: 추천템 (#links) ===== -->
   <div class="panel" id="panel-links" data-panel="links" role="tabpanel" aria-labelledby="tab-links">
     <div id="sections"></div>
     <div id="empty" class="empty" hidden>아직 준비 중이에요</div>
@@ -1054,6 +1059,9 @@ const WORK_SECTIONS = [
     if (item.icon === "mail") {
       return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="5.4" width="17.6" height="13.2" rx="2.6"/><path d="M4.8 7.4 12 13l7.2-5.6"/></svg>`;
     }
+    if (item.icon === "ig") {
+      return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>`;
+    }
     return "";
   }
 
@@ -1070,7 +1078,7 @@ const WORK_SECTIONS = [
         <span class="bar-title">${esc(item.title)}</span>
       </a>`;
     }).join("");
-    return `<section class="sec" aria-label="${esc(sec.title || "링크")}">
+    return `<section class="sec" aria-label="${esc(sec.title || "추천템")}">
       ${sec.title ? `<h2 class="sec-title">${esc(sec.title)}</h2>` : ""}
       <div class="bars">${rows}</div>
     </section>`;
@@ -1127,7 +1135,7 @@ const WORK_SECTIONS = [
   function render(){
     renderMarquee();
 
-    // Tab 1 — 링크
+    // Tab 1 — 추천템
     const links = (typeof SECTIONS !== "undefined" && SECTIONS) ? SECTIONS : [];
     document.getElementById("sections").innerHTML = renderList(links);
     document.getElementById("empty").hidden = links.length !== 0;

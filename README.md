@@ -1,7 +1,7 @@
 # keito-links · @kateoh.keito
 
 A mobile-first Korean link-in-bio page for **@kateoh.keito**, laid out in an INPK Link (인포크링크) style:
-top marquee → sticky profile header with a 3-tab bar → tab panels (*링크* · *튜토리얼* · *WORK WITH ME*), built from 2-column card grids, wide link bars, tutorial rows, and 3-column card grids.
+top marquee → sticky profile header with a 3-tab bar → tab panels (*추천템* · *튜토리얼* · *WORK WITH ME*), built from 2-column card grids, wide link bars, tutorial rows, and 3-column card grids.
 
 Tabs are URL-hash addressable: `#links` (default), `#tutorials`, `#work`.
 
@@ -15,7 +15,7 @@ Every block on the page lives in these lists:
 
 | Tab | Hash | Content variable(s) |
 | --- | --- | --- |
-| 링크 | `#links` | `SECTIONS` |
+| 추천템 | `#links` | `SECTIONS` |
 | 튜토리얼 | `#tutorials` | `TUTORIALS` |
 | WORK WITH ME | `#work` | `WORK_INTRO` (one-line intro), `WORK_SECTIONS` |
 
@@ -47,7 +47,7 @@ The dots (`· · ·`) between sections are added automatically.
 }
 ```
 
-For `bars`, `icon` can be `"monogram"` (K. tile), `"mono"` (single-letter tile — set `mono: "S."` for the mark), `"play"` (reel play disc), `"bag"` (storefront bag), `"mail"` (email envelope) or `"chat"` (inquiry bubble); leave it out for a plain art tile.
+For `bars`, `icon` can be `"monogram"` (K. tile), `"mono"` (single-letter tile — set `mono: "S."` for the mark), `"play"` (reel play disc), `"bag"` (storefront bag), `"mail"` (email envelope), `"ig"` (Instagram glyph) or `"chat"` (inquiry bubble); leave it out for a plain art tile.
 
 For `guides` (튜토리얼 tab), each item is a tutorial card with an art thumb (with a play disc), a `title`, a one-line `sub`, and a chevron — the number of rows grows automatically.
 
