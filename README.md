@@ -37,7 +37,7 @@ The dots (`· · ·`) between sections are added automatically.
 }
 ```
 
-For `bars`, `icon` can be `"monogram"` (K. tile), `"play"` (reel play disc), `"bag"` (storefront bag) or `"chat"` (inquiry bubble); leave it out for a plain art tile.
+For `bars`, `icon` can be `"monogram"` (K. tile), `"mono"` (single-letter tile — set `mono: "S."` for the mark), `"play"` (reel play disc), `"bag"` (storefront bag) or `"chat"` (inquiry bubble); leave it out for a plain art tile.
 
 ### Common edits
 

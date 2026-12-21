@@ -32,7 +32,8 @@
      url   : link destination (required)
      art   : built-in CSS art "art-01" … "art-12" (used when img is empty)
      img   : real photo path, e.g. "assets/bronzing-pearls.jpg"
-     icon  : bar thumb icon "monogram" | "play" | "bag" | "chat" (bars only, optional)
+     icon  : bar thumb icon "monogram" | "mono" | "play" | "bag" | "chat" (bars only, optional)
+     mono  : one-letter mark for icon "mono", e.g. "S." (bars only, optional)
 
    The first section appears right under the profile header.
    Dots (· · ·) are added automatically between sections.
@@ -75,6 +76,12 @@ const SECTIONS = [
         art: "art-03",
         icon: "bag",
         url: "https://www.amazon.com/shop/w.kateoh"
+      },
+      {
+        title: "ShopMy 뷰티 큐레이션",
+        icon: "mono",
+        mono: "S.",
+        url: "https://shopmy.us/kateoh"
       },
       {
         title: "1:1 문의 · 협업 안내",
@@ -803,6 +810,7 @@ const SECTIONS = [
 
   function barIconHTML(item){
     if (item.icon === "monogram") return `<span class="bar-mono">K.</span>`;
+    if (item.icon === "mono") return `<span class="bar-mono">${esc(item.mono || "K.")}</span>`;
     if (item.icon === "play") {
       return `<span class="disc play"><svg viewBox="0 0 10 12" fill="currentColor" aria-hidden="true"><path d="M0 0.6v10.8a.6.6 0 0 0 .93.5l8.5-5.4a.6.6 0 0 0 0-1L.93.1A.6.6 0 0 0 0 .6z"/></svg></span>`;
     }
