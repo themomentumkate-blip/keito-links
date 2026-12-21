@@ -1,7 +1,9 @@
 # keito-links · @kateoh.keito
 
 A mobile-first Korean link-in-bio page for **@kateoh.keito**, laid out in an INPK Link (인포크링크) style:
-top marquee → sticky profile header → 2-column card grid → wide link bars → 3-column card grids.
+top marquee → sticky profile header with a 3-tab bar → tab panels (*링크* · *튜토리얼* · *WORK WITH ME*), built from 2-column card grids, wide link bars, tutorial rows, and 3-column card grids.
+
+Tabs are URL-hash addressable: `#links` (default), `#tutorials`, `#work`.
 
 - **Live:** https://themomentumkate-blip.github.io/keito-links/
 - **Repo:** https://github.com/themomentumkate-blip/keito-links
@@ -9,7 +11,14 @@ top marquee → sticky profile header → 2-column card grid → wide link bars 
 ## How to update (2 minutes)
 
 Open `index.html` and find the `const SECTIONS = [ ... ]` block near the top, inside the first `<script>` tag.
-Every block on the page — 2-column grid, link bars, 3-column grid — is rendered from this one list.
+Every block on the page lives in these lists:
+
+| Tab | Hash | Content variable(s) |
+| --- | --- | --- |
+| 링크 | `#links` | `SECTIONS` |
+| 튜토리얼 | `#tutorials` | `TUTORIALS` |
+| WORK WITH ME | `#work` | `WORK_INTRO` (one-line intro), `WORK_SECTIONS` |
+
 The dots (`· · ·`) between sections are added automatically.
 
 ### Block types
@@ -19,6 +28,7 @@ The dots (`· · ·`) between sections are added automatically.
 | `"grid2"` | 2-column cards — square art on top + white title bar | `title`, `url`, `art` / `img`, `badge` (optional) |
 | `"grid3"` | 3-column cards — square art on top + title + 1-line muted sub | `title`, `sub`, `url`, `art` / `img`, `badge` (optional) |
 | `"bars"` | Full-width rounded link rows — 48×48 thumb on the left + centered title | `title`, `url`, `art` / `img`, `icon` (optional) |
+| `"guides"` | Tutorial rows — 48×48 art thumb (play disc) + title + muted sub + arrow | `title`, `sub`, `url`, `art` / `img`, `icon: "play"` (optional) |
 
 ```js
 {
@@ -37,12 +47,17 @@ The dots (`· · ·`) between sections are added automatically.
 }
 ```
 
-For `bars`, `icon` can be `"monogram"` (K. tile), `"mono"` (single-letter tile — set `mono: "S."` for the mark), `"play"` (reel play disc), `"bag"` (storefront bag) or `"chat"` (inquiry bubble); leave it out for a plain art tile.
+For `bars`, `icon` can be `"monogram"` (K. tile), `"mono"` (single-letter tile — set `mono: "S."` for the mark), `"play"` (reel play disc), `"bag"` (storefront bag), `"mail"` (email envelope) or `"chat"` (inquiry bubble); leave it out for a plain art tile.
+
+For `guides` (튜토리얼 tab), each item is a tutorial card with an art thumb (with a play disc), a `title`, a one-line `sub`, and a chevron — the number of rows grows automatically.
 
 ### Common edits
 
 - **Add or remove a card:** copy one `{ … }` item inside the section's `items` list (or delete it). Grids wrap automatically.
-- **Add a new section:** copy a whole `{ type, title, items }` block inside `SECTIONS` and move it where you want.
+- **Add a new section:** copy a whole `{ type, title, items }` block inside `SECTIONS` (or `TUTORIALS` / `WORK_SECTIONS`) and move it where you want.
+- **Add or edit a tutorial:** add an item to the `TUTORIALS` list (with its link) — the guide rows render automatically.
+- **Change the WORK WITH ME intro:** edit `const WORK_INTRO = "…"`.
+- **Switch tabs / deep-link a tab:** the tabs update the URL hash (`#links`, `#tutorials`, `#work`); opening the page with a hash selects that tab, and back/forward or typing a hash switches it. The tab labels live in `<nav class="tabs-row">`.
 - **Change the scrolling top banner:** edit `const MARQUEE = [ ... ]` near the top of `index.html` (phrases repeat automatically).
 - **Use a real photo instead of the built-in CSS art:** drop the image into `assets/` and set `img: "assets/bronzing-pearls.jpg"`. Leave `img: ""` to keep the soft pink CSS art.
 - **Change the section order:** reorder the blocks inside `SECTIONS` — the first block sits right under the profile header.
@@ -61,5 +76,5 @@ git add -A && git commit -m "Update link page" && git push
 
 - Palette (white base + darker espresso brown + muted light pink accent): pure white `#FFFFFF` page & cards, whisper-light warm tint `#FBF8F8` for bar thumb tiles, deep espresso ink `#1F110C` / `#261510`, secondary `#6B5852`, muted blush accent `#EFE0E3` / `#F5EAEC` / `#E9D3D8`, hairline borders `rgba(31,17,12,0.08)`.
 - Type: Plus Jakarta Sans 300–600 (Latin & numbers) + Pretendard Variable (Korean) — thin, airy weights only (`400`–`500` on the page, never bold).
-- Layout: sticky top with a scrolling muted-pink marquee bar + compact profile row (K. avatar, handle, 1-line bio, Instagram round button), then centered section titles and `· · ·` dot dividers between blocks: 2-column cards (`grid2`), wide link bars (`bars`), and 3-column cards with a 1-line sub (`grid3`).
+- Layout: sticky top with a scrolling muted-pink marquee bar + compact profile row (K. avatar, handle, 1-line bio, Instagram round button) + 3-tab bar (equal-width pill tabs, active pill `#F5EAEC` with a `#E9D3D8` hairline ring), then centered section titles and `· · ·` dot dividers between blocks: 2-column cards (`grid2`), wide link bars (`bars`), tutorial rows (`guides`), and 3-column cards with a 1-line sub (`grid3`).
 - Pure static HTML/CSS/JS — no build step, no dependencies other than Google Fonts + Pretendard CDN.
