@@ -1078,7 +1078,7 @@ const WORK_SECTIONS = [
         <span class="bar-title">${esc(item.title)}</span>
       </a>`;
     }).join("");
-    return `<section class="sec" aria-label="${esc(sec.title || "추천템")}">
+    return `<section class="sec" aria-label="${esc(sec.title || "링크")}">
       ${sec.title ? `<h2 class="sec-title">${esc(sec.title)}</h2>` : ""}
       <div class="bars">${rows}</div>
     </section>`;
