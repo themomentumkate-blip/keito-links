@@ -39,8 +39,12 @@
      sub   : one-line muted subtitle (grid3, guides)
      badge : small pill on the art (e.g. "NEW", optional)
      url   : link destination (required)
-     art   : built-in CSS art "art-01" … "art-12" (used when img is empty)
-     img   : real photo path, e.g. "assets/bronzing-pearls.jpg"
+     art   : built-in CSS art "art-01" … "art-12" (used when img is empty or fails to load)
+     img   : real photo URL (e.g. a cdn.shopify.com product image; covers the art tile)
+     imgFit: optional object-fit for the photo, e.g. "contain" (default cover)
+     imgPos: optional object-position for the photo crop, e.g. "50% 40%" (default center)
+     imgZoom / imgOrigin : optional CSS scale + transform-origin for a tighter product crop
+     imgBg : optional tile background behind a "contain" photo (matches the photo's own backdrop)
      icon  : bar thumb icon "monogram" | "mono" | "play" | "bag" | "chat" | "mail" | "ig" (bars only, optional)
      mono  : one-letter mark for icon "mono", e.g. "S." (bars only, optional)
 
@@ -48,8 +52,9 @@
    Dots (· · ·) are added automatically between sections.
    ============================================================ */
 const MARQUEE = [
-  "캘리포니아 · 데일리 뷰티 & 웰니스 셀렉트",
-  "KEITO SHOP & AMAZON FAVORITES"
+  "WHAT I ACTUALLY USE EVERYDAY",
+  "DAILY EDIT",
+  "안녕하세요🤎"
 ];
 
 const SECTIONS = [
@@ -61,26 +66,26 @@ const SECTIONS = [
         title: "구슬이",
         badge: "NEW",
         art: "art-01",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/images_8.jpg?v=1793870293&width=600",
+        url: "https://itskeito.com/products/bronzing-pearls"
       },
       {
         title: "딸기씨팩",
         art: "art-08",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/18004578_2.jpg?v=1793863857&width=600",
+        url: "https://itskeito.com/products/face-lift-mask"
       },
       {
         title: "분홍비누",
         art: "art-09",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/US-Polishing-Bar-2025-award.avif?v=1794277949&width=600",
+        url: "https://itskeito.com/products/polishing-bar"
       },
       {
         title: "루미",
         art: "art-07",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/lumiblue_acfdec87-3f56-405b-9003-8a918ef6064a.png?v=1794274416&width=600",
+        url: "https://itskeito.com/products/lumispa-blue-kr"
       }
     ]
   },
@@ -119,50 +124,57 @@ const SECTIONS = [
         title: "웰링이",
         sub: "붓기·라인 1분 케어",
         art: "art-02",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/18004391.webp?v=1794088394&width=600",
+        imgZoom: 1.7,
+        imgOrigin: "55% 45%",
+        url: "https://itskeito.com/products/wellspa-device"
       },
       {
         title: "머드팩",
         sub: "피지·노폐물 딥클린",
         art: "art-10",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/18001987.webp?v=1794091511&width=600",
+        url: "https://itskeito.com/products/glacial-mud-mask"
       },
       {
         title: "허벌 미네랄 배스",
         sub: "은은한 허브 반신욕",
         art: "art-11",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/01101225-herbal-mineral-bath-main_1.png?v=1793870903&width=600",
+        imgFit: "contain",
+        url: "https://itskeito.com/products/herbal-mineral-bath"
       },
       {
         title: "펩타놀",
         sub: "저녁 탄력·결 케어",
         art: "art-05",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/US-Retinol-Full-Size-Main-image.jpg?v=1796960977&width=600",
+        url: "https://itskeito.com/products/peptide-retinol-complex-kr"
       },
       {
         title: "퓨쳐세럼",
         sub: "고농축 안티에이징",
         art: "art-04",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/Screenshot_2026-11-09_at_8.43.18_PM.png?v=1794285805&width=600",
+        url: "https://itskeito.com/en-us/products/future-serum"
       },
       {
         title: "주름크림",
         sub: "눈가·팔자 집중 케어",
         art: "art-06",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/mothersdaypromo-web-product-15.png?v=1794284939&width=600",
+        imgFit: "contain",
+        imgBg: "#47704C",
+        url: "https://itskeito.com/en-us/products/line-corrector"
       },
       {
         title: "꾸덕 리프팅크림",
         sub: "쫀쫀 탄력 마무리",
         art: "art-12",
-        img: "",
-        url: "https://itskeito.com"
+        img: "https://cdn.shopify.com/s/files/1/0738/4154/1293/files/mothersdaypromo-web-product-13.png?v=1794284938&width=600",
+        imgFit: "contain",
+        imgBg: "#47704C",
+        url: "https://itskeito.com/en-us/products/uplifting-cream"
       }
     ]
   },
@@ -495,7 +507,11 @@ const WORK_SECTIONS = [
     position:absolute; inset:0;
     width:100%; height:100%;
     object-fit:cover;
+    object-position:center;
   }
+  /* real product photo (Shopify) — drop the CSS-art sheen so the photo stays crisp */
+  .thumb-art.has-img{ background:#FFFFFF; }
+  .thumb-art.has-img::after{ display:none; }
   /* 01 — bronzing pearls: fresh blush champagne with pearl orbs */
   .art-01{
     background:
@@ -965,7 +981,14 @@ const WORK_SECTIONS = [
   function thumbHTML(item){
     const art = artClass(item);
     if (item.img) {
-      return `<div class="thumb-art ${art}"><img src="${esc(item.img)}" alt="${esc(item.title || "")}" loading="lazy"></div>`;
+      const imgCss = [];
+      if (item.imgFit) imgCss.push(`object-fit:${item.imgFit}`);
+      if (item.imgPos) imgCss.push(`object-position:${item.imgPos}`);
+      if (item.imgZoom) imgCss.push(`transform:scale(${item.imgZoom})`);
+      if (item.imgOrigin) imgCss.push(`transform-origin:${item.imgOrigin}`);
+      const imgStyle = imgCss.length ? ` style="${esc(imgCss.join(";"))}"` : "";
+      const tileStyle = item.imgBg ? ` style="background:${esc(item.imgBg)}"` : "";
+      return `<div class="thumb-art has-img ${art}"${tileStyle}><img src="${esc(item.img)}" alt="${esc(item.title || "")}" loading="lazy" decoding="async"${imgStyle} onerror="this.parentNode.classList.remove('has-img');this.parentNode.removeAttribute('style');this.remove()"></div>`;
     }
     return `<div class="thumb-art ${art}"></div>`;
   }
