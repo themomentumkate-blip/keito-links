@@ -17,7 +17,7 @@ Every block on the page lives in these lists:
 | --- | --- | --- |
 | 추천템 | `#links` | `SECTIONS` |
 | 튜토리얼 | `#tutorials` | `TUTORIALS` |
-| WORK WITH ME | `#work` | `WORK_INTRO` (one-line intro), `WORK_SECTIONS` |
+| WORK WITH ME | `#work` | `WORK_SECTIONS` |
 
 The dots (`· · ·`) between sections are added automatically.
 
@@ -56,7 +56,6 @@ For `guides` (튜토리얼 tab), each item is a tutorial card with an art thumb 
 - **Add or remove a card:** copy one `{ … }` item inside the section's `items` list (or delete it). Grids wrap automatically.
 - **Add a new section:** copy a whole `{ type, title, items }` block inside `SECTIONS` (or `TUTORIALS` / `WORK_SECTIONS`) and move it where you want.
 - **Add or edit a tutorial:** add an item to the `TUTORIALS` list (with its link) — the guide rows render automatically.
-- **Change the WORK WITH ME intro:** edit `const WORK_INTRO = "…"`.
 - **Switch tabs / deep-link a tab:** the tabs update the URL hash (`#links`, `#tutorials`, `#work`); opening the page with a hash selects that tab, and back/forward or typing a hash switches it. The tab labels live in `<nav class="tabs-row">`.
 - **Change the scrolling top banner:** edit `const MARQUEE = [ ... ]` near the top of `index.html` (phrases repeat automatically).
 - **Use a real photo instead of the built-in CSS art:** drop the image into `assets/` and set `img: "assets/bronzing-pearls.jpg"`. Leave `img: ""` to keep the soft pink CSS art.

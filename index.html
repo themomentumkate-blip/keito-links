@@ -27,7 +27,7 @@
      guides: full-width tutorial cards (48px art thumb + title + 1-line sub + arrow)
 
    Three tabs share this file: SECTIONS (추천템, #links), TUTORIALS (튜토리얼, #tutorials),
-   WORK_INTRO + WORK_SECTIONS (WORK WITH ME, #work).
+   WORK_SECTIONS (WORK WITH ME, #work).
 
    item fields
      title : card / bar label (required)
@@ -215,8 +215,6 @@ const TUTORIALS = [
 ];
 
 /* ---------- Tab 3: WORK WITH ME (#work) ---------- */
-const WORK_INTRO = "내 이름으로 일하는 뷰티 · 웰니스 비즈니스, 그리고 진정성 있는 브랜드 협업";
-
 const WORK_SECTIONS = [
   {
     type: "bars",
@@ -833,38 +831,6 @@ const WORK_SECTIONS = [
     opacity:.8;
   }
 
-  /* ---------- intro card — WORK WITH ME ---------- */
-  .intro-card{
-    padding:26px 20px;
-    background:#FFFFFF;
-    border:1px solid var(--line);
-    border-radius:16px;
-    box-shadow:var(--shadow-xs);
-    text-align:center;
-  }
-  .intro-card p{
-    margin:0;
-    font-size:13.5px;
-    font-weight:400;
-    letter-spacing:-0.012em;
-    line-height:1.7;
-    color:var(--ink);
-    text-wrap:balance;
-  }
-  .intro-card .intro-mark{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    gap:5px;
-    margin:0 0 12px;
-  }
-  .intro-card .intro-mark i{
-    width:4px; height:4px;
-    border-radius:50%;
-    background:var(--dot);
-    display:block;
-  }
-
   /* ---------- Footer ---------- */
   .footer{
     margin-top:28px;
@@ -975,7 +941,6 @@ const WORK_SECTIONS = [
 
   <!-- ===== Tab 3: WORK WITH ME (#work) ===== -->
   <div class="panel" id="panel-work" data-panel="work" role="tabpanel" aria-labelledby="tab-work" hidden>
-    <div class="intro-card reveal" id="workIntro"></div>
     <div id="workSections"></div>
   </div>
 
@@ -1145,10 +1110,8 @@ const WORK_SECTIONS = [
     document.getElementById("tutorialSections").innerHTML = renderList(tutorials);
 
     // Tab 3 — WORK WITH ME
-    document.getElementById("workIntro").innerHTML =
-      `<span class="intro-mark" aria-hidden="true"><i></i><i></i><i></i></span><p>${esc(typeof WORK_INTRO !== "undefined" ? WORK_INTRO : "")}</p>`;
     const work = (typeof WORK_SECTIONS !== "undefined" && WORK_SECTIONS) ? WORK_SECTIONS : [];
-    document.getElementById("workSections").innerHTML = (work.length ? DOTS : "") + renderList(work);
+    document.getElementById("workSections").innerHTML = renderList(work);
   }
 
   /* ---------- Tabs & URL hash (#links / #tutorials / #work) ---------- */
